@@ -30,15 +30,20 @@ To filter by platform, local models or demo, use [SkydiveIndex](https://realtime
 
 ## 🔥 <a name="news"></a>News
 
+- **[2026-12-26]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.16 and v0.9.17, raising Gemini Live second-click accuracy to 23 of 24 (from 3 of 8), adding "stop" in 60-plus languages, letting long requests continue past 20 steps, and fixing Mac first-click in background windows.
+- **[2026-12-26]** [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.38, skipping duplicate requests when the page already shows an answer, moving the bar before clicking beneath it, dropping mid-task voice intake to 0.05 s from 0.55 s with Claude, and retrying alternative click methods for unresponsive buttons.
+- **[2026-12-26]** [Freefall](https://github.com/walidboulanouar/freefall) ships v0.3.2, a safety fix adding missing action confirmations and prompting before system actions (restart, shut down), payment and password steps.
+- **[2026-12-26]** [SeedDive](https://github.com/starixs/SeedDive) ships v0.0.24 and v0.0.25, adding KV cache prefix protection for faster long-task latency, native region screenshots with inspect zoom, and a CoreAudio microphone backend that fixes Bluetooth headphone and external mic issues on Mac.
+- **[2026-12-25]** [Hover](https://github.com/promptadvisers/hover) ships v0.9.14, adding ordered browser tab identity verification, side-by-side app targeting, 3-display spatial targeting, and improved safety diagnostics with reduced false positives.
+
+<details>
+<summary>Earlier news</summary>
+
 - **[2026-12-25]** [DeskDive](https://github.com/lymvista/DeskDive) ships v0.5.0, replacing the legacy daemon with a foreground agent shell (14 CLI presets), adding guarded multi-step MCP workflows, macOS ScreenCaptureKit capture, Wayland portal foundations, and an 8-language site.
 - **[2026-12-25]** [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.35 through v0.12.37, adding payment double-press protection, CAPTCHA handoff to the user, page verification before reporting a task done, and iPhone screen-sharing controls.
 - **[2026-12-25]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.14 and v0.9.15, improving Gemini Live small-button accuracy (32 to 43 of 48), fixing Linux X11 character input, adding Windows Settings element naming, and bundling a Codex fallback for old installs.
 - **[2026-12-25]** [Kalino](https://github.com/anycua/kalino) v0.2.1 raises the step limit to 12 per reply, verifies each click against the control's name, and doubles web-task success (2 to 4 of 9 with DeepSeek Flash).
 - **[2026-12-25]** [ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) ships v1.4.0 and v1.4.1, adding Linux x86_64 support, 108x faster UIA control ranking, and irreversible-action escalation guards for clicks on Send, Pay, Buy, Delete and Transfer.
-
-<details>
-<summary>Earlier news</summary>
-
 - **[2026-12-24]** [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.33 and v0.12.34, adding screen reading between model calls, cross-screen memory that survives conversation cuts, countdown awareness, form field verification before submit, and Mac audio listening.
 - **[2026-12-24]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.12 and v0.9.13, fixing Apple silicon scrolling, adding GNOME click support, Windows ARM speech acceleration, and proxy support for restricted networks.
 - **[2026-12-24]** [Dive Makeup](https://github.com/web-casa/divemakeup) ships v0.9.0 and v0.9.1, redesigning the UI with a Nordic sculpted ceramic theme, a 3-state floating island, a consolidated 3-tab control center, Windows 10 iGPU fallback, and personal instructions.

@@ -30,15 +30,20 @@
 
 ## 🔥 <a name="news"></a>动态
 
+- **[2026-12-26]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.16 和 v0.9.17，Gemini Live 第二次点击准确率升至 24 次中 23（此前 8 次中 3），加入 60 余种语言的"停止"语音指令、超 20 步的长请求继续执行，以及 Mac 后台窗口首次点击修复。
+- **[2026-12-26]** [Oxidive](https://github.com/nhtera/oxidive) 发布 v0.12.38，当页面已显示答复时自动跳过重复请求，点击前悬浮条自动避让，Claude 下语音即时接收延迟降至 0.05 秒（此前 0.55 秒），并为无响应按钮自动尝试替代点击方式。
+- **[2026-12-26]** [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.3.2 安全修复版，补齐缺失的操作确认，在系统操作（重启、关机）、支付和密码步骤前新增询问。
+- **[2026-12-26]** [SeedDive](https://github.com/starixs/SeedDive) 连发 v0.0.24 和 v0.0.25，加入 KV 缓存前缀保护以降低长任务首字延迟、原生区域截图与 inspect 局部放大，以及 CoreAudio 采麦后端修复蓝牙耳机和外接麦克风问题。
+- **[2026-12-25]** [Hover](https://github.com/promptadvisers/hover) 发布 v0.9.14，加入按序浏览器标签页身份校验、并排应用定位、三显示器空间定位和改进的安全诊断。
+
+<details>
+<summary>更早的动态</summary>
+
 - **[2026-12-25]** [DeskDive](https://github.com/lymvista/DeskDive) 发布 v0.5.0，以前台 agent shell（14 种 CLI 预设）取代旧守护进程，加入多步 MCP 工作流、macOS ScreenCaptureKit 截屏、Wayland 门户基础和 8 语言网站。
 - **[2026-12-25]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.35 到 v0.12.37，加入支付防重复点击、验证码交由用户处理、任务完成前的页面核查和 iPhone 屏幕共享控制。
 - **[2026-12-25]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.14 和 v0.9.15，提升 Gemini Live 小按钮准确率（48 次中 32 升至 43）、修复 Linux X11 字符输入、加入 Windows 设置元素命名和旧 Codex 兼容包。
 - **[2026-12-25]** [Kalino](https://github.com/anycua/kalino) v0.2.1 将单次回复步数上限提至 12，逐次校验点击目标名称，Web 任务成功率翻倍（DeepSeek Flash 下 9 个任务由 2 升至 4 个）。
 - **[2026-12-25]** [ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) 连发 v1.4.0 和 v1.4.1，加入 Linux x86_64 支持、UIA 控件排序 108 倍加速，以及对发送、支付、购买、删除和转账按钮的不可逆操作升级确认。
-
-<details>
-<summary>更早的动态</summary>
-
 - **[2026-12-24]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.33 和 v0.12.34，加入模型思考间隙的屏幕持续读取、跨会话中断的屏幕记忆、倒计时感知、表单提交前字段复核和 Mac 系统音频监听。
 - **[2026-12-24]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.12 和 v0.9.13，修复 Apple silicon 滚动、加入 GNOME 点击支持、Windows ARM 语音加速和受限网络代理支持。
 - **[2026-12-24]** [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.9.0 和 v0.9.1，以北欧雕刻陶瓷风格重新设计界面，加入三态悬浮岛、三合一控制中心、Windows 10 核显回退和个人指令文件。
