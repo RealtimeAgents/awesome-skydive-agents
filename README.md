@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/SkydiveIndex-Browse_all-2370cd?style=flat-square" alt="SkydiveIndex Browse all"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-160-0f172a?style=flat-square" alt="agents 160"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-161-0f172a?style=flat-square" alt="agents 161"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_APIs-3-0f172a?style=flat-square" alt="realtime APIs 3"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-4-0f172a?style=flat-square" alt="benchmarks 4"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/reverse_engineering-4-0f172a?style=flat-square" alt="reverse engineering 4"></a>
