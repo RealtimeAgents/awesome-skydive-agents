@@ -3,7 +3,7 @@
 <h1>Awesome Skydive Agents</h1>
 
 <p>
-  <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/SkydiveIndex-Browse_all-2370cd?style=flat-square" alt="SkydiveIndex Browse all"></a>
+  <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-Browse_all-2370cd?style=flat-square" alt="Skydive Index Browse all"></a>
   <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-166-0f172a?style=flat-square" alt="agents 166"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_APIs-3-0f172a?style=flat-square" alt="realtime APIs 3"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-6-0f172a?style=flat-square" alt="benchmarks 6"></a>
@@ -26,7 +26,7 @@
 
 A curated list of open-source Skydive agents, with the realtime models, building blocks, benchmarks and research behind them.
 
-To filter by platform, local models or demo, use [SkydiveIndex](https://realtimeagents.org/skydive-index/), the browsable version of this list.
+To see rankings, browse the full list, or filter by platform, local models or demo, go to [Skydive Index](https://realtimeagents.org/skydive-index/).
 
 ## 🔥 <a name="news"></a>News
 
