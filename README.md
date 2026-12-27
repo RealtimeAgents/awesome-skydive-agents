@@ -507,4 +507,3 @@ Thanks to all [contributors](https://github.com/RealtimeAgents/awesome-skydive-a
 ## 📄 <a name="licence"></a>Licence
 
 [CC0 1.0](LICENSE)
-
