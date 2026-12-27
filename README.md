@@ -6,7 +6,7 @@
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/SkydiveIndex-Browse_all-2370cd?style=flat-square" alt="SkydiveIndex Browse all"></a>
   <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-165-0f172a?style=flat-square" alt="agents 165"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_APIs-3-0f172a?style=flat-square" alt="realtime APIs 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-5-0f172a?style=flat-square" alt="benchmarks 5"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-6-0f172a?style=flat-square" alt="benchmarks 6"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/reverse_engineering-4-0f172a?style=flat-square" alt="reverse engineering 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/robotics-13-0f172a?style=flat-square" alt="robotics 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-Join-6a4ce2?style=flat-square" alt="Kordi Join"></a>
@@ -442,6 +442,7 @@ Benchmarks that score agents on tasks where timing decides success.
 
 - [RealtimeAgents/Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - The first benchmark designed for long-horizon interactive computer-use tasks. Version 1.5 includes 15 challenging tasks on a computer screen, created from real-world scenarios in life, work and games, and tests both System 1 and System 2 capabilities. Skydive can consistently solve only 33.3% of them. ([Leaderboard](https://realtimeagents.org/leaderboard/), [Paper](https://arxiv.org/abs/2610.22155))
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - Fifty browser games that keep running while the agent thinks, with a leaderboard.
+- [gstar-2026-team-project/QuickGameBench](https://github.com/gstar-2026-team-project/QuickGameBench) - Twenty realtime browser games lasting at most one minute each. Humans and agents receive the same streamed frames and use keyboard and mouse controls while the games keep running. ([Website](https://quickgamebench.com/), [Leaderboard](https://quickgamebench.com/leaderboard/), [Harbor dataset](https://hub.harborframework.com/datasets/gstar-2026-team-project/quick-game-bench))
 - [lexmount/livestage](https://github.com/lexmount/livestage) - Tests whether agents finish computer tasks and react correctly when interrupted by speech.
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - Lab robot and instrument tasks that screen agents run, with recorded trials and checks.
 - [0xtigerclaw/skybench](https://github.com/0xtigerclaw/skybench) - Compares Skydive and open-source computer-use agents on job applications and booking forms, with per-field scoring, time, cost and reproducible runs. ([Leaderboard](https://0xtigerclaw.github.io/skybench/))
