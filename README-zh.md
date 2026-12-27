@@ -4,9 +4,9 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/SkydiveIndex-%E6%B5%8F%E8%A7%88%E5%85%A8%E9%83%A8-2370cd?style=flat-square" alt="SkydiveIndex 浏览全部"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-159-0f172a?style=flat-square" alt="agent 159"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-163-0f172a?style=flat-square" alt="agent 163"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" alt="实时模型接口 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-4-0f172a?style=flat-square" alt="基准 4"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-5-0f172a?style=flat-square" alt="基准 5"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/%E6%9C%BA%E5%99%A8%E4%BA%BA-13-0f172a?style=flat-square" alt="机器人 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
@@ -32,6 +32,10 @@
 
 **2026-12-27**
 
+- [BlueSki](https://github.com/gvbytes/BlueSki) 提供原生 macOS 和 Windows 语音、文字操作客户端。Mac 已测试 Codex 和 Antigravity，Windows 已测试 Codex 和 Claude Code；其他 API 与本地模型接入仍属实验功能。
+- [BUA Dive](https://github.com/AliSharjeell/BUADive) 是 Rust 编写的 Windows agent，支持本地语音识别、订阅 CLI 或 API 模型接入，以及任务执行中的语音改口。
+- [SkyBench](https://github.com/0xtigerclaw/skybench) 公开电脑操作任务、评分代码和逐次运行记录，比较 Linux 与 macOS 上的表单准确率、用时与成本。（[排行榜](https://0xtigerclaw.github.io/skybench/)）
+- [Sleight-2B](https://huggingface.co/xyrod6/Sleight-2B) 预告基于 Qwen3.5-2B 的本地 GUI 动作模型，可读取无障碍控件或截图。示例代码已公开；MLX、GGUF 与完整权重计划于 12 月 28 日发布。
 - [Hover](https://github.com/promptadvisers/hover) 连发 v0.9.15 到 v0.9.17，加入共享前的"Read screen"预览确认、Windows 窗口左右贴靠命令、退出时 Codex 启动器清理、外观颜色预设与自定义取色器，以及本地向 Claude 提文字问题。
 - [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.17 到 v0.5.19，加入 Qwen 全栈语音提供者和 Claude 规划器适配器（混合语音）。
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) 发布 v0.19.0，降低大型 KDE 和 GNOME Wayland 桌面的屏幕共享 CPU 占用，支持在 KDE 上输入当前键盘布局缺失的字符，并可自定义悬浮条圆角半径。
@@ -183,6 +187,7 @@
 | [nickvasilescu/open-sky](https://github.com/nickvasilescu/open-sky)<br>![stars](https://img.shields.io/github/stars/nickvasilescu/open-sky?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/nickvasilescu/open-sky?style=flat-square&label=updated) | — | TypeScript | 🍎 🐧 | GPT-Live-1.2, orgo-agent |
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide)<br>![stars](https://img.shields.io/github/stars/priyanshusaini105/paraglide?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/priyanshusaini105/paraglide?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=priyanshusaini105%2Fparaglide"><img src="https://realtimeagents.org/skydive-index/priyanshusaini105--paraglide.webp" width="260" alt="paraglide demo"></a> | Rust | 🪟 🐧 | OpenRouter; Groq, Gemini, OpenAI, Anthropic, Ollama |
 | [GeekLuffy/ZeroDrag](https://github.com/GeekLuffy/ZeroDrag)<br>![stars](https://img.shields.io/github/stars/GeekLuffy/ZeroDrag?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/GeekLuffy/ZeroDrag?style=flat-square&label=updated) | — | Rust | 🪟 🐧 | Gemini, OpenAI, Anthropic, OpenRouter, DeepSeek, Ollama, LM Studio |
+| [gvbytes/BlueSki](https://github.com/gvbytes/BlueSki)<br>![stars](https://img.shields.io/github/stars/gvbytes/BlueSki?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/gvbytes/BlueSki?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=gvbytes%2FBlueSki"><img src="https://realtimeagents.org/skydive-index/gvbytes--blueski.webp" width="260" alt="BlueSki command drawer"></a> | Swift, Rust | 🍎 🪟 | Codex、Antigravity、Claude Code；Gemini / OpenAI / OpenRouter / 本地模型接入尚属实验功能 |
 | [kingcharleslzy-ai/deepfall](https://github.com/kingcharleslzy-ai/deepfall)<br>![stars](https://img.shields.io/github/stars/kingcharleslzy-ai/deepfall?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/kingcharleslzy-ai/deepfall?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=kingcharleslzy-ai%2Fdeepfall"><img src="https://realtimeagents.org/skydive-index/kingcharleslzy-ai--deepfall.webp" width="260" alt="deepfall demo"></a> | Swift | 🍎 🪟 | DeepSeek Flash |
 | [Alezander9/OpenDive](https://github.com/Alezander9/OpenDive)<br>![stars](https://img.shields.io/github/stars/Alezander9/OpenDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Alezander9/OpenDive?style=flat-square&label=updated) | — | Go | 🍎 🪟 | OpenAI, Claude, Gemini, MiniMax, DeepSeek |
 | [PansaLegrand/open-source-skydive](https://github.com/PansaLegrand/open-source-skydive)<br>![stars](https://img.shields.io/github/stars/PansaLegrand/open-source-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/PansaLegrand/open-source-skydive?style=flat-square&label=updated) | — | Rust | 🍎 🪟 | gpt-6-sol 经 Kie, 其他 Responses 服务; Gemini Live 指引 |
@@ -280,6 +285,7 @@
 | 项目 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;演&#8288;示&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 语言 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;平&#8288;台&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 模型 |
 | --- | --- | --- | --- | --- |
 | [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)<br>![stars](https://img.shields.io/github/stars/codeWithNitish01/OpenUltron?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/codeWithNitish01/OpenUltron?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=codeWithNitish01%2FOpenUltron"><img src="https://realtimeagents.org/skydive-index/codewithnitish01--openultron.webp" width="260" alt="OpenUltron demo"></a> | Python | 🪟 📱 | NVIDIA Nemotron, OpenRouter, Gemini, Ollama, Gemma, Claude, OpenAI |
+| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive)<br>![stars](https://img.shields.io/github/stars/AliSharjeell/BUADive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/AliSharjeell/BUADive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=AliSharjeell%2FBUADive">▶&nbsp;Demo</a> | Rust | 🪟 | Codex（ChatGPT）、Claude Code、Antigravity 等订阅 CLI；OpenAI / Anthropic / Gemini API key |
 | [deegolol/echo](https://github.com/deegolol/echo)<br>![stars](https://img.shields.io/github/stars/deegolol/echo?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/deegolol/echo?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=deegolol%2Fecho"><img src="https://realtimeagents.org/skydive-index/deegolol--echo.webp" width="260" alt="echo demo"></a> | Python | 🪟 | Claude Haiku, GPT-6 Luna, DeepSeek, Qwen4 本地, Echo Vision 1 |
 | [Kryzern/Nyx](https://github.com/Kryzern/Nyx)<br>![stars](https://img.shields.io/github/stars/Kryzern/Nyx?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Kryzern/Nyx?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=Kryzern%2FNyx">▶&nbsp;Demo</a> | Python | 🪟 | Gemini Live, Claude Haiku, DeepSeek, OpenAI 兼容接口 |
 | [PHANTOMTONYT/line](https://github.com/PHANTOMTONYT/line)<br>![stars](https://img.shields.io/github/stars/PHANTOMTONYT/line?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/PHANTOMTONYT/line?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=PHANTOMTONYT%2Fline"><img src="https://realtimeagents.org/skydive-index/phantomtonyt--line.webp" width="260" alt="line demo"></a> | Python | 🪟 📱 | OpenAI, Sarvam （语音）, 任意 OpenAI 兼容服务 |
@@ -408,6 +414,7 @@
 | [wenfengwang/opendive](https://github.com/wenfengwang/opendive) | <a href="https://realtimeagents.org/skydive-index/?project=wenfengwang%2Fopendive"><img src="https://realtimeagents.org/skydive-index/wenfengwang--opendive.webp" width="260" alt="opendive demo"></a> | 训练和部署全双工 computer-use 模型的框架；自有模型尚未就绪。 |
 | [lose4578/skyduplex](https://github.com/lose4578/skyduplex) | <a href="https://realtimeagents.org/skydive-index/?project=lose4578%2Fskyduplex"><img src="https://realtimeagents.org/skydive-index/lose4578--skyduplex.webp" width="260" alt="skyduplex demo"></a> | 训练来边看屏幕流边操作的 Qwen 权重，附训练代码和一个小的 Mac 客户端。 |
 | [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) | — | 9B 开放权重，根据屏幕画面每秒约三次操作鼠标和键盘。 |
+| [xyrod6/Sleight-2B](https://huggingface.co/xyrod6/Sleight-2B) | <a href="https://realtimeagents.org/skydive-index/?project=xyrod6%2FSleight-2B"><img src="https://realtimeagents.org/skydive-index/xyrod6--sleight-2b.webp" width="260" alt="Sleight-2B architecture"></a> | 基于 Qwen3.5-2B 的本地 GUI 动作模型，读取无障碍控件或截图。预览代码已公开；MLX、GGUF 与完整权重计划于 12 月 28 日发布。 |
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 
@@ -435,6 +442,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 五十个浏览器游戏，agent 思考时游戏照常进行，带排行榜。
 - [lexmount/livestage](https://github.com/lexmount/livestage) - 测试 agent 能否完成电脑任务，并在被语音打断时正确反应。
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - 由操作屏幕的 agent 完成的实验室机器人和仪器任务，附录像和检查。
+- [0xtigerclaw/skybench](https://github.com/0xtigerclaw/skybench) - 用求职申请和预约表单比较 Skydive 与开源电脑操作 agent，公开逐字段评分、用时、成本及可复现运行记录。（[排行榜](https://0xtigerclaw.github.io/skybench/)）
 
 ### 🤖 <a name="embodied-and-robotics"></a>具身与机器人
 
