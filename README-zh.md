@@ -30,27 +30,86 @@
 
 ## 🔥 <a name="news"></a>动态
 
-- **[2026-12-26]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.16 和 v0.9.17，Gemini Live 第二次点击准确率升至 24 次中 23（此前 8 次中 3），加入 60 余种语言的"停止"语音指令、超 20 步的长请求继续执行，以及 Mac 后台窗口首次点击修复。
-- **[2026-12-26]** [Oxidive](https://github.com/nhtera/oxidive) 发布 v0.12.38，当页面已显示答复时自动跳过重复请求，点击前悬浮条自动避让，Claude 下语音即时接收延迟降至 0.05 秒（此前 0.55 秒），并为无响应按钮自动尝试替代点击方式。
-- **[2026-12-26]** [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.3.2 安全修复版，补齐缺失的操作确认，在系统操作（重启、关机）、支付和密码步骤前新增询问。
-- **[2026-12-26]** [SeedDive](https://github.com/starixs/SeedDive) 连发 v0.0.24 和 v0.0.25，加入 KV 缓存前缀保护以降低长任务首字延迟、原生区域截图与 inspect 局部放大，以及 CoreAudio 采麦后端修复蓝牙耳机和外接麦克风问题。
-- **[2026-12-25]** [Hover](https://github.com/promptadvisers/hover) 发布 v0.9.14，加入按序浏览器标签页身份校验、并排应用定位、三显示器空间定位和改进的安全诊断。
+**2026-12-26**
+
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.16 和 v0.9.17，Gemini Live 第二次点击准确率升至 24 次中 23（此前 8 次中 3），加入 60 余种语言的"停止"语音指令、超 20 步的长请求继续执行，以及 Mac 后台窗口首次点击修复。
+- [Oxidive](https://github.com/nhtera/oxidive) 发布 v0.12.38，当页面已显示答复时自动跳过重复请求，点击前悬浮条自动避让，Claude 下语音即时接收延迟降至 0.05 秒（此前 0.55 秒），并为无响应按钮自动尝试替代点击方式。
+- [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.3.2 安全修复版，补齐缺失的操作确认，在系统操作（重启、关机）、支付和密码步骤前新增询问。
+- [SeedDive](https://github.com/starixs/SeedDive) 连发 v0.0.24 和 v0.0.25，加入 KV 缓存前缀保护以降低长任务首字延迟、原生区域截图与 inspect 局部放大，以及 CoreAudio 采麦后端修复蓝牙耳机和外接麦克风问题。
 
 <details>
 <summary>更早的动态</summary>
+<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
 
-- **[2026-12-25]** [DeskDive](https://github.com/lymvista/DeskDive) 发布 v0.5.0，以前台 agent shell（14 种 CLI 预设）取代旧守护进程，加入多步 MCP 工作流、macOS ScreenCaptureKit 截屏、Wayland 门户基础和 8 语言网站。
-- **[2026-12-25]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.35 到 v0.12.37，加入支付防重复点击、验证码交由用户处理、任务完成前的页面核查和 iPhone 屏幕共享控制。
-- **[2026-12-25]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.14 和 v0.9.15，提升 Gemini Live 小按钮准确率（48 次中 32 升至 43）、修复 Linux X11 字符输入、加入 Windows 设置元素命名和旧 Codex 兼容包。
-- **[2026-12-25]** [Kalino](https://github.com/anycua/kalino) v0.2.1 将单次回复步数上限提至 12，逐次校验点击目标名称，Web 任务成功率翻倍（DeepSeek Flash 下 9 个任务由 2 升至 4 个）。
-- **[2026-12-25]** [ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) 连发 v1.4.0 和 v1.4.1，加入 Linux x86_64 支持、UIA 控件排序 108 倍加速，以及对发送、支付、购买、删除和转账按钮的不可逆操作升级确认。
-- **[2026-12-24]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.33 和 v0.12.34，加入模型思考间隙的屏幕持续读取、跨会话中断的屏幕记忆、倒计时感知、表单提交前字段复核和 Mac 系统音频监听。
-- **[2026-12-24]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.12 和 v0.9.13，修复 Apple silicon 滚动、加入 GNOME 点击支持、Windows ARM 语音加速和受限网络代理支持。
-- **[2026-12-24]** [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.9.0 和 v0.9.1，以北欧雕刻陶瓷风格重新设计界面，加入三态悬浮岛、三合一控制中心、Windows 10 核显回退和个人指令文件。
-- **[2026-12-24]** [MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) 发布 Windows 预览版，加入浅色、深色和玻璃主题，修复本地 API 跨站请求安全漏洞。
-- **[2026-12-23]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.10 和 v0.9.11，加入多显示器支持、抗噪拾音和任务执行中对屏幕变化的容错。
-- **[2026-12-23]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.28 到 v0.12.32，加入自适应宽度悬浮条、破坏性操作后的验证确认、删除确认卡片和跨会话中断的长任务记忆。
-- **[2026-12-23]** [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.7.12 到 v0.8.0，加入 Linux Wayland 分数缩放、不调模型的网页 URL 解析、深水玻璃风格界面，许可证改为 Apache-2.0。
+**2026-12-25**
+
+- [Hover](https://github.com/promptadvisers/hover) 发布 v0.9.14，加入按序浏览器标签页身份校验、并排应用定位、三显示器空间定位和改进的安全诊断。
+- [DeskDive](https://github.com/lymvista/DeskDive) 发布 v0.5.0，以前台 agent shell（14 种 CLI 预设）取代旧守护进程，加入多步 MCP 工作流、macOS ScreenCaptureKit 截屏、Wayland 门户基础和 8 语言网站。
+- [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.35 到 v0.12.37，加入支付防重复点击、验证码交由用户处理、任务完成前的页面核查和 iPhone 屏幕共享控制。
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.14 和 v0.9.15，提升 Gemini Live 小按钮准确率（48 次中 32 升至 43）、修复 Linux X11 字符输入、加入 Windows 设置元素命名和旧 Codex 兼容包。
+- [Kalino](https://github.com/anycua/kalino) v0.2.1 将单次回复步数上限提至 12，逐次校验点击目标名称，Web 任务成功率翻倍（DeepSeek Flash 下 9 个任务由 2 升至 4 个）。
+- [ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) 连发 v1.4.0 和 v1.4.1，加入 Linux x86_64 支持、UIA 控件排序 108 倍加速，以及对发送、支付、购买、删除和转账按钮的不可逆操作升级确认。
+
+**2026-12-24**
+
+- [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.33 和 v0.12.34，加入模型思考间隙的屏幕持续读取、跨会话中断的屏幕记忆、倒计时感知、表单提交前字段复核和 Mac 系统音频监听。
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.12 和 v0.9.13，修复 Apple silicon 滚动、加入 GNOME 点击支持、Windows ARM 语音加速和受限网络代理支持。
+- [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.9.0 和 v0.9.1，以北欧雕刻陶瓷风格重新设计界面，加入三态悬浮岛、三合一控制中心、Windows 10 核显回退和个人指令文件。
+- [MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) 发布 Windows 预览版，加入浅色、深色和玻璃主题，修复本地 API 跨站请求安全漏洞。
+
+**2026-12-23**
+
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.10 和 v0.9.11，加入多显示器支持、抗噪拾音和任务执行中对屏幕变化的容错。
+- [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.28 到 v0.12.32，加入自适应宽度悬浮条、破坏性操作后的验证确认、删除确认卡片和跨会话中断的长任务记忆。
+- [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.7.12 到 v0.8.0，加入 Linux Wayland 分数缩放、不调模型的网页 URL 解析、深水玻璃风格界面，许可证改为 Apache-2.0。
+- [Kalino](https://github.com/anycua/kalino) v0.2.0 用 Rust 重写核心，整合为单个二进制文件。
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) 连发 v0.15.0 到 v0.18.0，加入经 WebDriverAgent 的 iOS 模式、LG webOS 电视后端和持续规划模式。
+
+**2026-12-22**
+
+- [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.6 到 v0.5.8，加入跨平台无障碍定位和弹性动作循环。
+- [Skydive-Neo](https://arxiv.org/abs/2612.36607)，港大、科大、NUS、清华、北大、浙大合作论文，在冻结的 27B VLM 上训练因果音频适配器和 CrossLink 端口，实现 470 ms 全双工桌面控制，在 OSWorld-Verified 上接近 Skydive。
+
+**2026-12-21**
+
+- [SkyDuplex](https://github.com/lose4578/skyduplex) 开源 4B 全双工 computer-use 模型权重，基于 Qwen3.5 训练，视觉流和实时操作直接写入权重，不是 agent 外壳。
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.6 到 v0.9.9，加入动作验证：检查滚动是否生效、输入是否改变了字段。
+- [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.0 到 v0.5.5，加入用户指针接管、跨平台光标滑动和跨显示器拖拽叠加层。
+- [DeskDive](https://github.com/lymvista/DeskDive) 连发 v0.4.1 和 v0.4.2，加入可选的本地录屏、俄语和德语界面、macOS 输入法行内组合和 Windows 前台启动协调。
+
+**2026-12-20**
+
+- [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 用可拖拽悬浮球取代 Dive Bar 面板，加入 AI 光标和键盘动作反馈叠加层。
+
+**2026-12-19**
+
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.3 到 v0.9.5，加入多显示器支持，修复 ChatGPT 连接。
+- [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 拆分四个桌面后端，加入终端控制台和 JSON CLI。
+- [SkyBridge](https://github.com/OpenGCUA/SkyBridge) 打出 v0.1.0 标签，首个正式发布。
+
+**2026-12-18**
+
+- OpenAI 把 Skydive 推到 Windows，并向 Plus 和 Business Standard 用户开放每周一小时免费试用，到 1 月 2 日截止。
+
+**2026-12-17**
+
+- [Freefall](https://github.com/walidboulanouar/freefall) 0.3.0 加入可选的全双工 Live 语音。
+- [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 删掉文本模型，只接实时会话模型。
+- BIGAI 发布全双工的 [Doppio](https://github.com/bigai-nlco/Doppio)。
+- Singular Intelligence 发布 [Skysurf](https://x.com/jianxliao/status/2133736734785433688) 演示，没有代码。
+
+**2026-12-16**
+
+- [Freefall](https://github.com/walidboulanouar/freefall) 一天内从约 1.09 万星涨到 1.93 万星。
+- [joyride](https://github.com/fundotinc/joyride) 把 Skydive 带到安卓。
+
+**2026-12-15**
+
+- 大部分开源替代品在这一天建仓，包括 [Freefall](https://github.com/walidboulanouar/freefall)。
+
+**2026-12-14**
+
+- OpenAI 在 ChatGPT macOS 应用里发布 Skydive，只对 Pro 和 Business Premium 开放。[OpenSky](https://github.com/saadkamal/opensky) 当天建仓。
 
 </details>
 
