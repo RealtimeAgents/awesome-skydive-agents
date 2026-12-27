@@ -30,16 +30,26 @@
 
 ## 🔥 <a name="news"></a>动态
 
-**2026-12-26**
+**2026-12-27**
 
-- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.16 和 v0.9.17，Gemini Live 第二次点击准确率升至 24 次中 23（此前 8 次中 3），加入 60 余种语言的"停止"语音指令、超 20 步的长请求继续执行，以及 Mac 后台窗口首次点击修复。
-- [Oxidive](https://github.com/nhtera/oxidive) 发布 v0.12.38，当页面已显示答复时自动跳过重复请求，点击前悬浮条自动避让，Claude 下语音即时接收延迟降至 0.05 秒（此前 0.55 秒），并为无响应按钮自动尝试替代点击方式。
-- [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.3.2 安全修复版，补齐缺失的操作确认，在系统操作（重启、关机）、支付和密码步骤前新增询问。
-- [SeedDive](https://github.com/starixs/SeedDive) 连发 v0.0.24 和 v0.0.25，加入 KV 缓存前缀保护以降低长任务首字延迟、原生区域截图与 inspect 局部放大，以及 CoreAudio 采麦后端修复蓝牙耳机和外接麦克风问题。
+- [Hover](https://github.com/promptadvisers/hover) 连发 v0.9.15 到 v0.9.17，加入共享前的"Read screen"预览确认、Windows 窗口左右贴靠命令、退出时 Codex 启动器清理、外观颜色预设与自定义取色器，以及本地向 Claude 提文字问题。
+- [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.17 到 v0.5.19，加入 Qwen 全栈语音提供者和 Claude 规划器适配器（混合语音）。
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) 发布 v0.19.0，降低大型 KDE 和 GNOME Wayland 桌面的屏幕共享 CPU 占用，支持在 KDE 上输入当前键盘布局缺失的字符，并可自定义悬浮条圆角半径。
+- [SeedDive](https://github.com/starixs/SeedDive) 发布 v0.0.27，一键免登充值、灵动岛交互优化和全端 StarDive 命名统一。同时发布 Windows v0.0.26 构建。
 
 <details>
 <summary>更早的动态</summary>
 <!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
+
+**2026-12-26**
+
+- [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.16 到 v0.9.18，Gemini Live 第二次点击准确率升至 24 次中 23（此前 8 次中 3），加入 60 余种语言的"停止"语音指令、超 20 步的长请求继续执行、Mac 后台窗口首次点击修复，以及修复约 30 个问题（含滚动和日历点击的误停、AI 中途纠错恢复、单次语音延长至 2 分钟）。
+- [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.38 到 v0.12.40，当页面已显示答复时自动跳过重复请求，点击前悬浮条自动避让，Claude 下语音即时接收延迟降至 0.05 秒，加入 Mac 刘海灵动岛悬浮条、按屏幕文字识别并安全检查无名按钮、点击无效时自动重试，并减少长任务误停。
+- [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.3.2 安全修复版，补齐缺失的操作确认，在系统操作（重启、关机）、支付和密码步骤前新增询问。
+- [SeedDive](https://github.com/starixs/SeedDive) 连发 v0.0.24 到 v0.0.26，加入 KV 缓存前缀保护以降低长任务首字延迟、原生区域截图与 inspect 局部放大、CoreAudio 采麦后端修复蓝牙耳机和外接麦克风问题、轻量 A2UI 微界面组件（倒计时、秒表、待办便签）、全屏高清观察准确度提升、语音风控和可编辑的本机记忆。
+- [Dive Makeup](https://github.com/web-casa/divemakeup) 发布 v0.10.0 大版本，全新深水/浅水视觉体系与小潜吉祥物、追加写入 KV 缓存前缀流、Skydive-Arena 基准测试结果、四拍语音反馈和最多 48 个控件的 Set-of-Marks 叠加层。
+- [ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) 连发 v1.5.0 和 v1.5.1，引入文本优先 UIA 流式引擎（标准 UI 步骤零图像 token）、本地零 LLM 操作断言、灵动岛 2.0（含新增 Mini 尺寸）、本地 GPU 推理超时支持和主题工作室。
+- [DeskDive](https://github.com/lymvista/DeskDive) 连发 v0.5.1 和 v0.5.2，修复 Windows Graphics Capture 卸载崩溃、加入 XWayland 黑帧诊断、原生 vLLM 和 SGLang 实时 WebSocket 方言、土耳其语界面和 Windows DWM 隐藏窗口覆盖修复。
 
 **2026-12-25**
 
