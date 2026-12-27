@@ -30,16 +30,26 @@ To filter by platform, local models or demo, use [SkydiveIndex](https://realtime
 
 ## 🔥 <a name="news"></a>News
 
-**2026-12-26**
+**2026-12-27**
 
-- [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.16 and v0.9.17, raising Gemini Live second-click accuracy to 23 of 24 (from 3 of 8), adding "stop" in 60-plus languages, letting long requests continue past 20 steps, and fixing Mac first-click in background windows.
-- [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.38, skipping duplicate requests when the page already shows an answer, moving the bar before clicking beneath it, dropping mid-task voice intake to 0.05 s from 0.55 s with Claude, and retrying alternative click methods for unresponsive buttons.
-- [Freefall](https://github.com/walidboulanouar/freefall) ships v0.3.2, a safety fix adding missing action confirmations and prompting before system actions (restart, shut down), payment and password steps.
-- [SeedDive](https://github.com/starixs/SeedDive) ships v0.0.24 and v0.0.25, adding KV cache prefix protection for faster long-task latency, native region screenshots with inspect zoom, and a CoreAudio microphone backend that fixes Bluetooth headphone and external mic issues on Mac.
+- [Hover](https://github.com/promptadvisers/hover) ships v0.9.15 through v0.9.17, adding a "Read screen" preview before sharing, window tiling commands on Windows, Codex launcher cleanup on quit, appearance color presets with a custom picker, and local text questions to Claude.
+- [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.17 through v0.5.19, adding a Qwen full-stack voice provider and a Claude planner adapter with mixed speech.
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) ships v0.19.0, lowering CPU use for screen sharing on large KDE and GNOME Wayland desktops, typing characters missing from the active keyboard layout on KDE, and adding a configurable floating bar corner radius.
+- [SeedDive](https://github.com/starixs/SeedDive) ships v0.0.27 with one-click top-up without re-login, Dynamic Island interaction refinements, and full StarDive branding unification. Also ships a Windows v0.0.26 build.
 
 <details>
 <summary>Earlier news</summary>
 <!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
+
+**2026-12-26**
+
+- [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.16 through v0.9.18, raising Gemini Live second-click accuracy to 23 of 24 (from 3 of 8), adding "stop" in 60-plus languages, letting long requests continue past 20 steps, fixing Mac first-click in background windows, and fixing about 30 issues including false pauses during scrolling and calendar clicks, AI mistake recovery mid-request, and extending single-turn voice input to 2 minutes.
+- [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.38 through v0.12.40, skipping duplicate requests when the page already shows an answer, moving the bar before clicking beneath it, dropping mid-task voice intake to 0.05 s from 0.55 s with Claude, adding a Mac notch Dynamic Island bar, recognizing and safety-checking unnamed buttons by their screen text, retrying clicks that change nothing, and cutting stalled long-task stops.
+- [Freefall](https://github.com/walidboulanouar/freefall) ships v0.3.2, a safety fix adding missing action confirmations and prompting before system actions (restart, shut down), payment and password steps.
+- [SeedDive](https://github.com/starixs/SeedDive) ships v0.0.24 through v0.0.26, adding KV cache prefix protection for faster long-task latency, native region screenshots with inspect zoom, a CoreAudio microphone backend that fixes Bluetooth headphone and external mic issues on Mac, lightweight A2UI micro-widgets (countdown, stopwatch, to-do sticky notes), accuracy improvements for full-screen HD observation, voice risk control, and editable on-device memory.
+- [Dive Makeup](https://github.com/web-casa/divemakeup) ships v0.10.0, a major release with a Deep/Shallow Water visual redesign, Xiaoqian mascot, append-only KV-cache prefix flow, Skydive-Arena benchmark results, 4-beat voice feedback, and Set-of-Marks overlays for up to 48 controls.
+- [ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) ships v1.5.0 and v1.5.1, introducing a text-first UIA streaming engine that drops image tokens on standard UI steps, local zero-LLM action assertions, Dynamic Island 2.0 with a new Mini pill size, local GPU rig timeout support, and a theme studio.
+- [DeskDive](https://github.com/lymvista/DeskDive) ships v0.5.1 and v0.5.2, fixing a Windows Graphics Capture teardown crash, adding XWayland black-frame diagnostics, native vLLM and SGLang realtime WebSocket dialects, Turkish locale, and a Windows DWM-cloaked window coverage fix.
 
 **2026-12-25**
 
