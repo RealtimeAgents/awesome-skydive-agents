@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/SkydiveIndex-Browse_all-2370cd?style=flat-square" alt="SkydiveIndex Browse all"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-165-0f172a?style=flat-square" alt="agents 165"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-166-0f172a?style=flat-square" alt="agents 166"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_APIs-3-0f172a?style=flat-square" alt="realtime APIs 3"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-6-0f172a?style=flat-square" alt="benchmarks 6"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/reverse_engineering-4-0f172a?style=flat-square" alt="reverse engineering 4"></a>
@@ -327,6 +327,7 @@ Desktop agents built for Linux first. Platforms: 🍎 macOS, 🪟 Windows, 🐧 
 | [heisck/computer-dive](https://github.com/heisck/computer-dive)<br>![stars](https://img.shields.io/github/stars/heisck/computer-dive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/heisck/computer-dive?style=flat-square&label=updated) | — | Python | 🐧 | Claude Code, Codex, Antigravity, Ollama, LM Studio, vLLM |
 | [vipulgote1999/openskydive](https://github.com/vipulgote1999/openskydive)<br>![stars](https://img.shields.io/github/stars/vipulgote1999/openskydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/vipulgote1999/openskydive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=vipulgote1999%2Fopenskydive"><img src="https://realtimeagents.org/skydive-index/vipulgote1999--openskydive.webp" width="260" alt="openskydive demo"></a> | Python | 🐧 | OpenAI-compatible, d1-Omni-2B, Dexter-1 |
 | [mutex-solutions/parachute](https://github.com/mutex-solutions/parachute)<br>![stars](https://img.shields.io/github/stars/mutex-solutions/parachute?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/mutex-solutions/parachute?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=mutex-solutions%2Fparachute"><img src="https://realtimeagents.org/skydive-index/mutex-solutions--parachute.webp" width="260" alt="parachute demo"></a> | Rust | 🐧 📱 | Any Anthropic or OpenAI-compatible endpoint, incl. local |
+| [lorenzo-leuck/pombagira-computer-use](https://github.com/lorenzo-leuck/pombagira-computer-use)<br>![stars](https://img.shields.io/github/stars/lorenzo-leuck/pombagira-computer-use?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/lorenzo-leuck/pombagira-computer-use?style=flat-square&label=updated) | — | Python | 🐧 | GPT-6 Luna, any OpenAI-compatible server; Nemotron 3.5 ASR and Dexter-1 local |
 
 ### 📱 <a name="phone-and-browser-agents"></a>Phone and Browser Agents
 
