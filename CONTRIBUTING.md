@@ -21,14 +21,14 @@ This list is for Skydive agents: open-source agents that, like OpenAI's Skydive,
 
 3. **Make your changes:** Edit `README.md` and `README-zh.md` with your additions or corrections. If you cannot write one of the languages, say so in the pull request and a maintainer will add it. Please follow the existing format and style. When adding a new project, make sure to include:
 
-    * The right section. A desktop agent goes by the systems it runs on today: Cross-Platform for two or more of macOS, Windows and Linux, otherwise Mac, Windows or Linux. Something that needs the official Skydive service goes in Skydive Clients and Integrations, and an add-on for a coding agent in Plugins and MCP Servers. If a new section is needed, add it to the list under Projects with its emoji, and give it a one-line description under its heading. [SkydiveIndex](https://realtimeagents.org/skydive-index/) reads its groups from that list, so keep its format.
+    * The right section. A desktop agent goes by the systems it runs on today: Cross-Platform for two or more of macOS, Windows and Linux, otherwise Mac, Windows or Linux. Something that needs the official Skydive service goes in Skydive Clients and Integrations, and an add-on for a coding agent in Plugins and MCP Servers. If a new section is needed, add it to the list under Projects with its emoji, and give it a one-line description under its heading. [Skydive Index](https://realtimeagents.org/skydive-index/) reads its groups from that list, so keep its format.
     * In sections with a table, a row with the same columns as the rows around it, linked as `owner/repo`, with platforms written as icons (🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS):
 
    ```markdown
    | [owner/repo](https://github.com/owner/repo)<br>![stars](https://img.shields.io/github/stars/owner/repo?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/owner/repo?style=flat-square&label=updated) | — | Python | 🍎 🪟 | Gemini Live, Ollama |
    ```
 
-    * If the project has a demo, a link to it in the Demo column: `<a href="https://link-to-the-demo">▶&nbsp;Demo</a>` in place of the `—`. We replace it with a picture when the project is added to [SkydiveIndex](https://realtimeagents.org/skydive-index/). Benchmarks and robotics projects have a description only, without a picture or demo link.
+    * If the project has a demo, a link to it in the Demo column: `<a href="https://link-to-the-demo">▶&nbsp;Demo</a>` in place of the `—`. We replace it with a picture when the project is added to [Skydive Index](https://realtimeagents.org/skydive-index/). Benchmarks and robotics projects have a description only, without a picture or demo link.
     * In the other sections, a list entry with a brief description:
 
    ```markdown
