@@ -445,6 +445,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 五十个浏览器游戏，agent 思考时游戏照常进行，带排行榜。
 - [gstar-2026-team-project/QuickGameBench](https://github.com/gstar-2026-team-project/QuickGameBench) - 20 个实时浏览器游戏，每局不超过一分钟。人类与 agent 接收相同的实时画面，使用键盘和鼠标操作，游戏在 agent 思考时继续运行。（[网站](https://quickgamebench.com/)、[排行榜](https://quickgamebench.com/leaderboard/)、[Harbor 数据集](https://hub.harborframework.com/datasets/gstar-2026-team-project/quick-game-bench)）
 - [lexmount/livestage](https://github.com/lexmount/livestage) - 测试 agent 能否完成电脑任务，并在被语音打断时正确反应。
+- [XTRose29/RT-SAFE](https://github.com/XTRose29/RT-SAFE) - 评测具身智能体能否在模拟城市中安全导航。智能体推理时，行人和车辆仍在移动。（[项目主页](https://xtrose29.github.io/RT-SAFE/)、[论文](https://arxiv.org/abs/2610.09294)）
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - 由操作屏幕的 agent 完成的实验室机器人和仪器任务，附录像和检查。
 - [0xtigerclaw/skybench](https://github.com/0xtigerclaw/skybench) - 用求职申请和预约表单比较 Skydive 与开源电脑操作 agent，公开逐字段评分、用时、成本及可复现运行记录。（[排行榜](https://0xtigerclaw.github.io/skybench/)）
 
