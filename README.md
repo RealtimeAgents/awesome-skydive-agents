@@ -484,6 +484,7 @@ Collections about Skydive that others keep.
 - [sleep2agi/Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) - Curated list of Skydive resources, alternatives, design patterns and benchmarks.
 - [95percentile/awesome-skydive](https://github.com/95percentile/awesome-skydive) - Side-by-side tables of open-source apps that use your computer while you talk to them.
 - [Ruiqi-Yan/Awesome-Skydive](https://github.com/Ruiqi-Yan/Awesome-Skydive) - Curated links on Skydive: official docs, alternatives, companion tools, research and showcases.
+- [monlex13/desk-pick-three](https://github.com/monlex13/desk-pick-three) - Filter desktop assistants by operating system, offline support and voice or keyboard input. The picker is available in 21 languages.
 
 ## 💬 <a name="community"></a>Community
 

@@ -484,6 +484,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 - [sleep2agi/Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) - Skydive 资源、替代品、设计模式和基准的精选列表。
 - [95percentile/awesome-skydive](https://github.com/95percentile/awesome-skydive) - 边听你说边操作电脑的开源应用，并排对比表格。
 - [Ruiqi-Yan/Awesome-Skydive](https://github.com/Ruiqi-Yan/Awesome-Skydive) - Skydive 相关链接精选：官方文档、替代品、配套工具、研究和展示。
+- [monlex13/desk-pick-three](https://github.com/monlex13/desk-pick-three) - 按操作系统、离线支持和语音或键盘输入方式筛选桌面助手。筛选页面支持 21 种语言。
 
 ## 💬 <a name="community"></a>社区
 
