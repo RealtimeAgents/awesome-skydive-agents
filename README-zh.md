@@ -32,6 +32,7 @@
 
 **2026-12-28**
 
+- 🏆 CMU 的 [FlashCUA](https://github.com/Pranjal2041/FlashCUA)（运行 DeepSeek-V4.1-Flash-1214）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 上的 Pass@1 达到 46.7%，成为 Skydive Index 上表现最好的开源 agent！它的表现与 OpenAI 的 Skydive 相当，速度快 2 倍以上！
 - [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os) 的 live mode 可用语音操作安卓手机和 Mac 上的应用，通过你自己电脑上的 Claude Code 运行，按设计会在发送、付款、预订或删除前先询问。（[演示](https://x.com/Hrishikeshl8iv/status/2134634982060753216)）
 - [RT-SAFE](https://github.com/XTRose29/RT-SAFE) 评测具身 agent 在模拟城市中行动是否安全，agent 思考时城市照常运转。在最难的设置下，八个模型实时运行时的碰撞次数是世界暂停时的 12.3 倍，而任务完成率相近。（[网站](https://xtrose29.github.io/RT-SAFE/)、[论文](https://arxiv.org/abs/2610.09294)）
 - [ANEMLL Agent Host](https://github.com/Anemll/anemll_macOS_agent) 在 Apple 芯片 Mac 上用语音或键盘操作电脑，语音识别、屏幕分析和规划都可以在本地运行，也可选接 OpenAI 兼容 API。（[演示](https://www.anemll.com/agent/demo.mp4)）

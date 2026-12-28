@@ -32,6 +32,7 @@ To see rankings, browse the full list, or filter by platform, local models or de
 
 **2026-12-28**
 
+- 🏆 CMU's [FlashCUA](https://github.com/Pranjal2041/FlashCUA) (running DeepSeek-V4.1-Flash-1214) reaches a 46.7% Pass@1 on [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/), making it the best-performing open-source agent on the Skydive Index! It performs comparably to OpenAI's Skydive while running over 2x faster!
 - [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os) has a live mode that works the apps on an Android phone or a Mac by voice. It runs through Claude Code on your own computer and is built to ask before it sends, pays, books or deletes. ([Demo](https://x.com/Hrishikeshl8iv/status/2134634982060753216))
 - [RT-SAFE](https://github.com/XTRose29/RT-SAFE) tests how safely embodied agents move through a simulated city that keeps going while they think. Across eight models in its hardest setting, real-time execution led to 12.3 times as many collisions as a paused world, at similar task completion. ([Website](https://xtrose29.github.io/RT-SAFE/), [Paper](https://arxiv.org/abs/2610.09294))
 - [ANEMLL Agent Host](https://github.com/Anemll/anemll_macOS_agent) controls a Mac by voice or keyboard on Apple silicon. Speech recognition, screen analysis and planning can all run locally, and an OpenAI-compatible API is optional. ([Demo](https://www.anemll.com/agent/demo.mp4))
