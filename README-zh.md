@@ -4,9 +4,9 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-%E6%B5%8F%E8%A7%88%E5%85%A8%E9%83%A8-2370cd?style=flat-square" alt="Skydive Index 浏览全部"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-166-0f172a?style=flat-square" alt="agent 166"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-167-0f172a?style=flat-square" alt="agent 167"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" alt="实时模型接口 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-6-0f172a?style=flat-square" alt="基准 6"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-7-0f172a?style=flat-square" alt="基准 7"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/%E6%9C%BA%E5%99%A8%E4%BA%BA-13-0f172a?style=flat-square" alt="机器人 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
@@ -350,6 +350,7 @@
 | [dimivelev/droiddive-android](https://github.com/dimivelev/droiddive-android)<br>![stars](https://img.shields.io/github/stars/dimivelev/droiddive-android?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/dimivelev/droiddive-android?style=flat-square&label=updated) | — | Kotlin | 📱 | Gemini 4 Live |
 | [hl-yang96/PhoneDive](https://github.com/hl-yang96/PhoneDive)<br>![stars](https://img.shields.io/github/stars/hl-yang96/PhoneDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/hl-yang96/PhoneDive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=hl-yang96%2FPhoneDive"><img src="https://realtimeagents.org/skydive-index/hl-yang96--phonedive.webp" width="260" alt="PhoneDive demo"></a> | Python | 🍎 📱 | Codex CLI, OpenAI, DeepSeek |
 | [akhileshchandaluri/Tara](https://github.com/akhileshchandaluri/Tara)<br>![stars](https://img.shields.io/github/stars/akhileshchandaluri/Tara?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/akhileshchandaluri/Tara?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=akhileshchandaluri%2FTara"><img src="https://realtimeagents.org/skydive-index/akhileshchandaluri--tara.webp" width="260" alt="Tara demo"></a> | Kotlin | 📱 | On-device (Kroko ASR, MiniLM); any OpenAI-compatible API optional |
+| [coderexpert123/personal-agent-os](https://github.com/coderexpert123/personal-agent-os)<br>![stars](https://img.shields.io/github/stars/coderexpert123/personal-agent-os?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/coderexpert123/personal-agent-os?style=flat-square&label=updated) | <a href="https://x.com/Hrishikeshl8iv/status/2134634982060753216">▶&nbsp;Demo</a> | TypeScript | 🍎 📱 | Claude（经 Claude Code）、Jev |
 
 ### 🪂 <a name="skydive-clients-and-integrations"></a>Skydive 客户端与集成
 
@@ -445,6 +446,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 五十个浏览器游戏，agent 思考时游戏照常进行，带排行榜。
 - [gstar-2026-team-project/QuickGameBench](https://github.com/gstar-2026-team-project/QuickGameBench) - 20 个实时浏览器游戏，每局不超过一分钟。人类与 agent 接收相同的实时画面，使用键盘和鼠标操作，游戏在 agent 思考时继续运行。（[网站](https://quickgamebench.com/)、[排行榜](https://quickgamebench.com/leaderboard/)、[Harbor 数据集](https://hub.harborframework.com/datasets/gstar-2026-team-project/quick-game-bench)）
 - [lexmount/livestage](https://github.com/lexmount/livestage) - 测试 agent 能否完成电脑任务，并在被语音打断时正确反应。
+- [XTRose29/RT-SAFE](https://github.com/XTRose29/RT-SAFE) - 评测具身智能体能否在模拟城市中安全导航。智能体推理时，行人和车辆仍在移动。（[项目主页](https://xtrose29.github.io/RT-SAFE/)、[论文](https://arxiv.org/abs/2610.09294)）
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - 由操作屏幕的 agent 完成的实验室机器人和仪器任务，附录像和检查。
 - [0xtigerclaw/skybench](https://github.com/0xtigerclaw/skybench) - 用求职申请和预约表单比较 Skydive 与开源电脑操作 agent，公开逐字段评分、用时、成本及可复现运行记录。（[排行榜](https://0xtigerclaw.github.io/skybench/)）
 
