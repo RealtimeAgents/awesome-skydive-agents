@@ -4,9 +4,9 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-Browse_all-2370cd?style=flat-square" alt="Skydive Index Browse all"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-166-0f172a?style=flat-square" alt="agents 166"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-167-0f172a?style=flat-square" alt="agents 167"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_APIs-3-0f172a?style=flat-square" alt="realtime APIs 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-6-0f172a?style=flat-square" alt="benchmarks 6"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-7-0f172a?style=flat-square" alt="benchmarks 7"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/reverse_engineering-4-0f172a?style=flat-square" alt="reverse engineering 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/robotics-13-0f172a?style=flat-square" alt="robotics 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-Join-6a4ce2?style=flat-square" alt="Kordi Join"></a>
@@ -350,6 +350,7 @@ Agents that work an Android phone, an iPhone or a web browser instead of the who
 | [dimivelev/droiddive-android](https://github.com/dimivelev/droiddive-android)<br>![stars](https://img.shields.io/github/stars/dimivelev/droiddive-android?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/dimivelev/droiddive-android?style=flat-square&label=updated) | — | Kotlin | 📱 | Gemini 4 Live |
 | [hl-yang96/PhoneDive](https://github.com/hl-yang96/PhoneDive)<br>![stars](https://img.shields.io/github/stars/hl-yang96/PhoneDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/hl-yang96/PhoneDive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=hl-yang96%2FPhoneDive"><img src="https://realtimeagents.org/skydive-index/hl-yang96--phonedive.webp" width="260" alt="PhoneDive demo"></a> | Python | 🍎 📱 | Codex CLI, OpenAI, DeepSeek |
 | [akhileshchandaluri/Tara](https://github.com/akhileshchandaluri/Tara)<br>![stars](https://img.shields.io/github/stars/akhileshchandaluri/Tara?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/akhileshchandaluri/Tara?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=akhileshchandaluri%2FTara"><img src="https://realtimeagents.org/skydive-index/akhileshchandaluri--tara.webp" width="260" alt="Tara demo"></a> | Kotlin | 📱 | On-device (Kroko ASR, MiniLM); any OpenAI-compatible API optional |
+| [coderexpert123/personal-agent-os](https://github.com/coderexpert123/personal-agent-os)<br>![stars](https://img.shields.io/github/stars/coderexpert123/personal-agent-os?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/coderexpert123/personal-agent-os?style=flat-square&label=updated) | <a href="https://x.com/Hrishikeshl8iv/status/2134634982060753216">▶&nbsp;Demo</a> | TypeScript | 🍎 📱 | Claude via Claude Code, Jev |
 
 ### 🪂 <a name="skydive-clients-and-integrations"></a>Skydive Clients and Integrations
 
