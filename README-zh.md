@@ -34,6 +34,13 @@
 
 - [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os) 的 live mode 可用语音操作安卓手机和 Mac 上的应用，通过你自己电脑上的 Claude Code 运行，按设计会在发送、付款、预订或删除前先询问。（[演示](https://x.com/Hrishikeshl8iv/status/2134634982060753216)）
 - [RT-SAFE](https://github.com/XTRose29/RT-SAFE) 评测具身 agent 在模拟城市中行动是否安全，agent 思考时城市照常运转。在最难的设置下，八个模型实时运行时的碰撞次数是世界暂停时的 12.3 倍，而任务完成率相近。（[网站](https://xtrose29.github.io/RT-SAFE/)、[论文](https://arxiv.org/abs/2610.09294)）
+- [OpenSky](https://github.com/saadkamal/opensky) 发布 v0.9.19，修复 40 多个问题。Apple 芯片 Mac 换用更大的语音模型，600 条测试录音中正确识别的指令从 267 条提高到 404 条，德、法等键盘布局的快捷键修正，韩、日、中文文字输入修复，Gemini 4 Neon 现可点击和输入。
+- [BUA Dive](https://github.com/AliSharjeell/BUADive) 发布 v3.0.0 和 v4.0.0，新增 macOS Apple Silicon 支持、MCP 服务器、语音操控中可中途修改目标、意图安全护栏、macOS 回声消除、阿拉伯语和印尼语语音命令，以及可选的 Qwen3-ASR 0.6B 本地语音。
+- [Kalino](https://github.com/anycua/kalino) v0.2.2 在 macOS 和 Linux 上提供原生应用窗口和设置界面，每次回复最多 30 步，通过无障碍直接点击命名控件，支持 ChatGPT fast mode。
+- [Oxidive](https://github.com/nhtera/oxidive) 发布 v0.12.42 和 v0.12.43。v0.12.42 为安全修复，不再未经询问就按下仅以图标显示的发送、删除或支付按钮。v0.12.43 新增导出前边缘检测、时间线和日历拖拽改进，以及按上下文区分同名按钮。
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) 发布 v0.20.0 和 v0.20.1，Linux 和 Windows 回复中可渲染 LaTeX 公式，支持希伯来语和阿拉伯语的从右到左文本排版，Android 端新增 Shizuku 助手错误报告和 Portal 回退。
+- [Dive Makeup](https://github.com/web-casa/divemakeup) 发布 v0.10.1，包含八项社区 bug 修复、TrustedRouter OpenAI 兼容提供商、llama.cpp GBNF 语法、零光标后台执行、内存内离线 OCR 技能回放，以及 Windows HiDPI 定位修复。
+- [SeedDive](https://github.com/starixs/SeedDive) 发布 Windows v0.0.29 构建，包含输入边界加固、事件驱动结果核实、答复弹出窗口、声纹锁和千问语义 VAD。
 
 <details>
 <summary>更早的动态</summary>
