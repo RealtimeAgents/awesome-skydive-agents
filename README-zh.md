@@ -30,6 +30,15 @@
 
 ## 🔥 <a name="news"></a>动态
 
+**2026-12-28**
+
+- [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os) 的 live mode 可用语音操作安卓手机和 Mac 上的应用，通过你自己电脑上的 Claude Code 运行，按设计会在发送、付款、预订或删除前先询问。（[演示](https://x.com/Hrishikeshl8iv/status/2134634982060753216)）
+- [RT-SAFE](https://github.com/XTRose29/RT-SAFE) 评测具身 agent 在模拟城市中行动是否安全，agent 思考时城市照常运转。在最难的设置下，八个模型实时运行时的碰撞次数是世界暂停时的 12.3 倍，而任务完成率相近。（[网站](https://xtrose29.github.io/RT-SAFE/)、[论文](https://arxiv.org/abs/2610.09294)）
+
+<details>
+<summary>更早的动态</summary>
+<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
+
 **2026-12-27**
 
 - [BlueSki](https://github.com/gvbytes/BlueSki) 提供原生 macOS 和 Windows 语音、文字操作客户端。Mac 已测试 Codex 和 Antigravity，Windows 已测试 Codex 和 Claude Code；其他 API 与本地模型接入仍属实验功能。
@@ -40,10 +49,6 @@
 - [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.17 到 v0.5.19，加入 Qwen 全栈语音提供者和 Claude 规划器适配器（混合语音）。
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) 发布 v0.19.0，降低大型 KDE 和 GNOME Wayland 桌面的屏幕共享 CPU 占用，支持在 KDE 上输入当前键盘布局缺失的字符，并可自定义悬浮条圆角半径。
 - [SeedDive](https://github.com/starixs/SeedDive) 发布 v0.0.27，一键免登充值、灵动岛交互优化和全端 StarDive 命名统一。同时发布 Windows v0.0.26 构建。
-
-<details>
-<summary>更早的动态</summary>
-<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
 
 **2026-12-26**
 
