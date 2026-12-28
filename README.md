@@ -30,6 +30,15 @@ To see rankings, browse the full list, or filter by platform, local models or de
 
 ## 🔥 <a name="news"></a>News
 
+**2026-12-28**
+
+- [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os) has a live mode that works the apps on an Android phone or a Mac by voice. It runs through Claude Code on your own computer and is built to ask before it sends, pays, books or deletes. ([Demo](https://x.com/Hrishikeshl8iv/status/2134634982060753216))
+- [RT-SAFE](https://github.com/XTRose29/RT-SAFE) tests how safely embodied agents move through a simulated city that keeps going while they think. Across eight models in its hardest setting, real-time execution led to 12.3 times as many collisions as a paused world, at similar task completion. ([Website](https://xtrose29.github.io/RT-SAFE/), [Paper](https://arxiv.org/abs/2610.09294))
+
+<details>
+<summary>Earlier news</summary>
+<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
+
 **2026-12-27**
 
 - [BlueSki](https://github.com/gvbytes/BlueSki) offers native macOS and Windows apps with voice and text control. Codex and Antigravity are tested on Mac, Codex and Claude Code on Windows; other API and local providers remain experimental.
@@ -40,10 +49,6 @@ To see rankings, browse the full list, or filter by platform, local models or de
 - [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.17 through v0.5.19, adding a Qwen full-stack voice provider and a Claude planner adapter with mixed speech.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) ships v0.19.0, lowering CPU use for screen sharing on large KDE and GNOME Wayland desktops, typing characters missing from the active keyboard layout on KDE, and adding a configurable floating bar corner radius.
 - [SeedDive](https://github.com/starixs/SeedDive) ships v0.0.27 with one-click top-up without re-login, Dynamic Island interaction refinements, and full StarDive branding unification. Also ships a Windows v0.0.26 build.
-
-<details>
-<summary>Earlier news</summary>
-<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
 
 **2026-12-26**
 
