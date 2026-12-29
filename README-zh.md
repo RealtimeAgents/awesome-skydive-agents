@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-%E6%B5%8F%E8%A7%88%E5%85%A8%E9%83%A8-2370cd?style=flat-square" alt="Skydive Index 浏览全部"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-173-0f172a?style=flat-square" alt="agent 173"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-174-0f172a?style=flat-square" alt="agent 174"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" alt="实时模型接口 3"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-7-0f172a?style=flat-square" alt="基准 7"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
@@ -32,6 +32,8 @@
 
 **2026-12-29**
 
+- 新收录 Meta 和约翰斯·霍普金斯大学的 [OmniStream](https://github.com/facebookresearch/Omnistream)。它训练全模态模型在画面进行中回答语音请求，并能多轮追问。在项目自己的多轮测试上，Qwen3-Omni 从 20.1% 提高到 42.6%。代码以及数据和基准的标注已公开，采用非商业许可证。（[项目主页](https://xingruiwang.github.io/projects/omnistream/)、[论文](https://arxiv.org/abs/2612.31986)、[数据](https://huggingface.co/collections/RyanWW/omnistream-6b2ec3597f2cb348ec6abc63)）
+- 新收录 [HandsFlight](https://github.com/rosasynthesiz/handsflight)，支持 macOS 和 Windows，可用本地模型或自己的 API 密钥。它工作时可以随时纠正，也可以在步骤之间实时观看屏幕。目前需要从源码构建。
 - 新收录 [Deskmage](https://github.com/SiluPanda/deskmage)，支持 macOS 和 Linux，另有 Windows 预览版。它用自己训练的 48 MB Gemma 4 E2B 附加模型离线执行文字请求；有 Gemini Live 或 OpenAI Realtime 密钥时可以语音对话，并能随时打断。v0.3.1 可填写网页表单，并支持 ARM 版 Linux。（[演示](https://silupanda.github.io/deskmage/)）
 - [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.4.0，首次运行默认使用 Drive 模式，默认规划模型改为 GPT-6.1 Terra，在 macOS 上每一步之后立即检查结果。项目自己的 macOS 测试通过 412 次中的 375 次，v0.3.1 为 330 次中的 84 次。
 - [BUA Dive](https://github.com/AliSharjeell/BUADive) 发布 v5.0.0，新增 Linux 支持（X11 和 Wayland）、用于快速操作的本地小型视觉模型 Dive-Vision-0.8B，以及一次拖放多个文件。
@@ -264,7 +266,7 @@
 | [CiphersLab/Wispx](https://github.com/CiphersLab/Wispx)<br>![stars](https://img.shields.io/github/stars/CiphersLab/Wispx?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/CiphersLab/Wispx?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=CiphersLab%2FWispx"><img src="https://realtimeagents.org/skydive-index/cipherslab--wispx.webp" width="260" alt="Wispx demo"></a> | Python | 🍎 🪟 🐧 | OpenAI, Claude, Gemini, OpenRouter, DeepSeek, OpenCode, Ollama |
 | [Vansh-Sharmaa/voxclick](https://github.com/Vansh-Sharmaa/voxclick)<br>![stars](https://img.shields.io/github/stars/Vansh-Sharmaa/voxclick?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Vansh-Sharmaa/voxclick?style=flat-square&label=updated) | — | Python | 🍎 🪟 🐧 | OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio |
 | [SiluPanda/deskmage](https://github.com/SiluPanda/deskmage)<br>![stars](https://img.shields.io/github/stars/SiluPanda/deskmage?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/SiluPanda/deskmage?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=SiluPanda%2Fdeskmage"><img src="https://realtimeagents.org/skydive-index/silupanda--deskmage.webp" width="260" alt="deskmage demo"></a> | Rust, Swift | 🍎 🪟 🐧 | 自带的 Gemma 4 E2B 本地附加模型；Ollama；Claude、OpenAI、Gemini；Gemini Live / OpenAI Realtime |
-| [rosasynthesiz/handsflight](https://github.com/rosasynthesiz/handsflight)<br>![stars](https://img.shields.io/github/stars/rosasynthesiz/handsflight?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/rosasynthesiz/handsflight?style=flat-square&label=updated) | <a href="https://github.com/rosasynthesiz/handsflight/blob/main/docs/pictures/handsflight-demo.webp">▶&nbsp;Demo</a> | Swift, C# | 🍎 🪟 | 任意 OpenAI 兼容 API、本地模型服务 |
+| [rosasynthesiz/handsflight](https://github.com/rosasynthesiz/handsflight)<br>![stars](https://img.shields.io/github/stars/rosasynthesiz/handsflight?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/rosasynthesiz/handsflight?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=rosasynthesiz%2Fhandsflight"><img src="https://realtimeagents.org/skydive-index/rosasynthesiz--handsflight.webp" width="260" alt="handsflight demo"></a> | Swift, C# | 🍎 🪟 | 任意 OpenAI 兼容 API、本地模型服务 |
 
 ### 🍎 <a name="mac-agents"></a>Mac agent
 
@@ -459,6 +461,7 @@
 | [lose4578/skyduplex](https://github.com/lose4578/skyduplex) | <a href="https://realtimeagents.org/skydive-index/?project=lose4578%2Fskyduplex"><img src="https://realtimeagents.org/skydive-index/lose4578--skyduplex.webp" width="260" alt="skyduplex demo"></a> | 训练来边看屏幕流边操作的 Qwen 权重，附训练代码和一个小的 Mac 客户端。 |
 | [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) | — | 9B 开放权重，根据屏幕画面每秒约三次操作鼠标和键盘。 |
 | [xyrod6/Sleight-2B](https://huggingface.co/xyrod6/Sleight-2B) | <a href="https://realtimeagents.org/skydive-index/?project=xyrod6%2FSleight-2B"><img src="https://realtimeagents.org/skydive-index/xyrod6--sleight-2b.webp" width="260" alt="Sleight-2B architecture"></a> | 基于 Qwen3.5-2B 的本地 GUI 动作模型，读取无障碍控件或截图。权重已按 Apache-2.0 发布，有 MLX、GGUF 与完整权重，最小 1.3 GB。 |
+| [facebookresearch/Omnistream](https://github.com/facebookresearch/Omnistream) | <a href="https://realtimeagents.org/skydive-index/?project=facebookresearch%2FOmnistream">▶&nbsp;Demo</a> | Meta 和约翰斯·霍普金斯大学的训练代码，让全模态模型在画面进行中回答语音请求，附训练数据和基准。采用非商业许可证；训练好的权重尚未公开。（[项目主页](https://xingruiwang.github.io/projects/omnistream/)、[论文](https://arxiv.org/abs/2612.31986)、[数据](https://huggingface.co/collections/RyanWW/omnistream-6b2ec3597f2cb348ec6abc63)） |
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 
