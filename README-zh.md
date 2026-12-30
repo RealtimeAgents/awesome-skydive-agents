@@ -4,9 +4,9 @@
 
 <p>
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-%E6%B5%8F%E8%A7%88%E5%85%A8%E9%83%A8-2370cd?style=flat-square" alt="Skydive Index 浏览全部"></a>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-174-0f172a?style=flat-square" alt="agent 174"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-175-0f172a?style=flat-square" alt="agent 175"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" alt="实时模型接口 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-16-0f172a?style=flat-square" alt="基准 16"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-17-0f172a?style=flat-square" alt="基准 17"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/%E6%9C%BA%E5%99%A8%E4%BA%BA-13-0f172a?style=flat-square" alt="机器人 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
@@ -30,6 +30,23 @@
 
 ## 🔥 <a name="news"></a>动态
 
+**2026-12-30**
+
+- 新收录 [Blood Fall](https://github.com/rchasman/blood-fall)，用语音或文字操作 Mac。语音识别和规划都可以在 Mac 本机运行，也可以用云端模型。作者在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 公开测试站上跑了三次，15 个任务分别通过 [8](https://arena.realtimeagents.org/results/34af6c4f471d41ec)、[6](https://arena.realtimeagents.org/results/1d762a00d7f561f6) 和 [10](https://arena.realtimeagents.org/results/8b16d11a7e8a7ffc) 个；开发时用的也是这些任务。目前需要从源码构建。（[报告](https://github.com/rchasman/blood-fall/blob/main/docs/realtime-bench-1.5-report.md)）
+- 开放模型新收录 [TickCUA](https://github.com/sunggukcha/tickcua)。它只有 20 万个参数，能记住任务列表里短暂出现的告警，在列表重新排序后点击正确的任务，可直接在浏览器里运行。（[演示](https://sunggukcha.github.io/tickcua/)、[论文](https://arxiv.org/abs/2612.44286)）
+- [基准](https://github.com/RealtimeAgents/awesome-skydive-agents#benchmarks-and-evaluations)从 7 个增加到 17 个，新增 Skydive-Arena、Gym-Anything-RT、GameDojo、DynaCU-Bench 等，以及 [AICC Bench](https://github.com/sunggukcha/aicc-bench)，它测试语音助手能否在需要时检索并及时回答。
+- [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.5.0，共享整个屏幕时会明确显示，报告成功前会先确认网页已打开或文件已保存。它自己的 macOS 测试 412 次通过 380 次，误报成功 1 次。
+- [OpenSky](https://github.com/saadkamal/opensky) 发布 v0.9.21，可以用语音回答它的确认问题：每次要说出一个新的数字，视频里的声音就无法批准付款。Linux 版下载后即可使用语音，也可以用“Hey Opensky”唤醒。
+- [Open Skydive](https://github.com/Valen-Team/open-skydive) 发布 v0.7.0，用小巧的悬浮栏取代原来的大工作台，可选自动执行、每步确认或仅做指引，并能把任务存为工作流。云端实时语音已移除。
+- [Benson](https://github.com/kenveroworks/benson) 发布 v2.0.0，新增小动画和指出点击位置的标注、可自行开启的自动记忆，Mac 上还能生成图片。给人发消息前会先让你确认。
+- [Open Voice Cursor](https://github.com/voice-cursor/open-voice-cursor) 发布 v0.3.0 和 v0.3.1，可以用语音与 Codex、Claude Code 和 Orca 沟通，不会替你批准请求，并在 agent 完成或需要你时提醒。
+- [Droid](https://github.com/AlexanderDetkov/droid) 发布 v0.14，可用 Google 账号使用 Gemini，各模型共享同一份记忆，并修复了 ChatGPT 无法操作手机的问题。
+- [SGLang-Omni](https://github.com/sgl-project/sglang-omni) 支持 MiniCPM-o 5.5，包括原生全双工语音和对话中的工具调用，可用单卡或多卡运行。
+
+<details>
+<summary>更早的动态</summary>
+<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
+
 **2026-12-29**
 
 - 新收录 Meta 和约翰斯·霍普金斯大学的 [OmniStream](https://github.com/facebookresearch/Omnistream)。它训练全模态模型在画面进行中回答语音请求，并能多轮追问。在项目自己的多轮测试上，Qwen3-Omni 从 20.1% 提高到 42.6%。代码以及数据和基准的标注已公开，采用非商业许可证。（[项目主页](https://xingruiwang.github.io/projects/omnistream/)、[论文](https://arxiv.org/abs/2612.31986)、[数据](https://huggingface.co/collections/RyanWW/omnistream-6b2ec3597f2cb348ec6abc63)）
@@ -42,10 +59,6 @@
 - [Hey Mint](https://github.com/shivatmax/heymint) 发布 v1.15.0，下载约 2.7 GB 后，听、想、说都可以在 Mac 本机完成，无需密钥或账号。
 - [Actilo](https://github.com/HosniBelfeki/actilo) 发布 v0.3.0，新增可随时打断的实时对话（通过 Gemini Live），并在宣布完成前重新查看屏幕。模型在“运行”框里输入命令行时，现在会先询问。
 - [Deepfall](https://github.com/kingcharleslzy-ai/deepfall) 发布 v0.27.0 至 v0.29.0，办公工具默认自动安装，Windows 新增只指给你看、由你自己点的“这次只教我”，可用极简胶囊代替蓝铃，语音转文字后可先修改再发送。
-
-<details>
-<summary>更早的动态</summary>
-<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
 
 **2026-12-28**
 
@@ -318,9 +331,9 @@
 | [joshdeanski/skyfall](https://github.com/joshdeanski/skyfall)<br>![stars](https://img.shields.io/github/stars/joshdeanski/skyfall?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/joshdeanski/skyfall?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=joshdeanski%2Fskyfall"><img src="https://realtimeagents.org/skydive-index/joshdeanski--skyfall.webp" width="260" alt="skyfall demo"></a> | Swift | 🍎 | Claude Haiku, Sonnet, Opus; 可选 Jev |
 | [ImLukeF/scuba](https://github.com/ImLukeF/scuba)<br>![stars](https://img.shields.io/github/stars/ImLukeF/scuba?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/ImLukeF/scuba?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=ImLukeF%2Fscuba"><img src="https://realtimeagents.org/skydive-index/imlukef--scuba.webp" width="260" alt="scuba demo"></a> | Swift | 🍎 | Claude Code, Codex, Antigravity, Gemini API |
 | [StopBanning/wilco](https://github.com/StopBanning/wilco)<br>![stars](https://img.shields.io/github/stars/StopBanning/wilco?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/StopBanning/wilco?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=StopBanning%2Fwilco"><img src="https://realtimeagents.org/skydive-index/stopbanning--wilco.webp" width="260" alt="wilco demo"></a> | Rust | 🍎 | Claude, Gemini |
-| [samvidh75/Skyfall](https://github.com/samvidh75/Skyfall)<br>![stars](https://img.shields.io/github/stars/samvidh75/Skyfall?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/samvidh75/Skyfall?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=samvidh75%2FSkyfall"><img src="https://realtimeagents.org/skydive-index/samvidh75--skyfall.webp" width="260" alt="Skyfall demo"></a> | Python | 🍎 | OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama |
+| [samvidh75/Bossmouse](https://github.com/samvidh75/Bossmouse)<br>![stars](https://img.shields.io/github/stars/samvidh75/Bossmouse?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/samvidh75/Bossmouse?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=samvidh75%2FBossmouse"><img src="https://realtimeagents.org/skydive-index/samvidh75--bossmouse.webp" width="260" alt="Bossmouse demo"></a> | Python | 🍎 | OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama |
 | [Siim/superdive](https://github.com/Siim/superdive)<br>![stars](https://img.shields.io/github/stars/Siim/superdive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Siim/superdive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=Siim%2Fsuperdive"><img src="https://realtimeagents.org/skydive-index/siim--superdive.webp" width="260" alt="superdive demo"></a> | Swift | 🍎 | Claude Code, Codex, Antigravity; Jev, Groq, MLX 或 Ollama 视觉模型 |
-| [rchasman/blood-fall](https://github.com/rchasman/blood-fall)<br>![stars](https://img.shields.io/github/stars/rchasman/blood-fall?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/rchasman/blood-fall?style=flat-square&label=updated) | <a href="https://blood-fall.vercel.app/">▶&nbsp;Demo</a> | Blood | 🍎 | 本地 oMLX (Qwen4-35B) 与 Metal Qwen3-ASR；AI Gateway（GPT-6.3-Astra、Claude Opus 5.5、DeepSeek-V4.1-Flash、Jev） |
+| [rchasman/blood-fall](https://github.com/rchasman/blood-fall)<br>![stars](https://img.shields.io/github/stars/rchasman/blood-fall?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/rchasman/blood-fall?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=rchasman%2Fblood-fall">▶&nbsp;Demo</a> | Blood | 🍎 | OpenAI, Claude, Gemini, OpenRouter, AI Gateway；oMLX, Ollama, LM Studio |
 
 ### 🪟 <a name="windows-agents"></a>Windows agent
 
@@ -383,7 +396,7 @@
 | [AlexanderDetkov/droid](https://github.com/AlexanderDetkov/droid)<br>![stars](https://img.shields.io/github/stars/AlexanderDetkov/droid?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/AlexanderDetkov/droid?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=AlexanderDetkov%2Fdroid">▶&nbsp;Demo</a> | Kotlin | 📱 | 免费模型、ChatGPT、Claude |
 | [chenshaorong0118/apple-hid-agent](https://github.com/chenshaorong0118/apple-hid-agent)<br>![stars](https://img.shields.io/github/stars/chenshaorong0118/apple-hid-agent?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/chenshaorong0118/apple-hid-agent?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=chenshaorong0118%2Fapple-hid-agent"><img src="https://realtimeagents.org/skydive-index/chenshaorong0118--apple-hid-agent.webp" width="260" alt="apple-hid-agent demo"></a> | Python | 📲 | Gemini Live, Claude Code, Codex, OpenClaw, Ollama |
 | [andrewmlu/parachute](https://github.com/andrewmlu/parachute)<br>![stars](https://img.shields.io/github/stars/andrewmlu/parachute?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/andrewmlu/parachute?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=andrewmlu%2Fparachute"><img src="https://realtimeagents.org/skydive-index/andrewmlu--parachute.webp" width="260" alt="parachute demo"></a> | Python | 🍎 🐧 | OpenAI, ChatGPT 经 Codex, OpenRouter, vLLM, Ollama |
-| [tamtom/phonedive](https://github.com/tamtom/phonedive)<br>![stars](https://img.shields.io/github/stars/tamtom/phonedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/tamtom/phonedive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=tamtom%2Fphonedive">▶&nbsp;Demo</a> | Swift, Kotlin | 📱 📲 | Gemini Live, OpenAI Realtime, ChatGPT, DeepSeek, OpenRouter, Claude Code; 可选 OpenAI Skydive 服务 |
+| [tamtom/phonedive](https://github.com/tamtom/phonedive)<br>![stars](https://img.shields.io/github/stars/tamtom/phonedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/tamtom/phonedive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=tamtom%2Fphonedive"><img src="https://realtimeagents.org/skydive-index/tamtom--phonedive.webp" width="260" alt="phonedive demo"></a> | Swift, Kotlin | 📱 📲 | Gemini Live, OpenAI Realtime, ChatGPT, DeepSeek, OpenRouter, Claude Code; 可选 OpenAI Skydive 服务 |
 | [dafaaifiando/skydive-fold](https://github.com/dafaaifiando/skydive-fold)<br>![stars](https://img.shields.io/github/stars/dafaaifiando/skydive-fold?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/dafaaifiando/skydive-fold?style=flat-square&label=updated) | — | Kotlin | 📱 | Gemini Live, GLM-5.4, Gemini, OpenAI, OpenRouter, UI-TARS |
 | [himanshujain112/skytaps](https://github.com/himanshujain112/skytaps)<br>![stars](https://img.shields.io/github/stars/himanshujain112/skytaps?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/himanshujain112/skytaps?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=himanshujain112%2Fskytaps"><img src="https://realtimeagents.org/skydive-index/himanshujain112--skytaps.webp" width="260" alt="skytaps demo"></a> | Kotlin | 📱 | ChatGPT Skydive, Gemini Live, GPT Realtime, Vosk（指令） |
 | [zkcpku/OpenWebSkydive](https://github.com/zkcpku/OpenWebSkydive)<br>![stars](https://img.shields.io/github/stars/zkcpku/OpenWebSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/zkcpku/OpenWebSkydive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=zkcpku%2FOpenWebSkydive"><img src="https://realtimeagents.org/skydive-index/zkcpku--openwebskydive.webp" width="260" alt="OpenWebSkydive demo"></a> | TypeScript | 🍎 🪟 🐧 | Qwen3-VL-4B, MiniCPM-o 4.5, Gemini 2.5, Qwen-Omni |
@@ -463,7 +476,7 @@
 | [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) | — | 9B 开放权重，根据屏幕画面每秒约三次操作鼠标和键盘。 |
 | [xyrod6/Sleight-2B](https://huggingface.co/xyrod6/Sleight-2B) | <a href="https://realtimeagents.org/skydive-index/?project=xyrod6%2FSleight-2B"><img src="https://realtimeagents.org/skydive-index/xyrod6--sleight-2b.webp" width="260" alt="Sleight-2B architecture"></a> | 基于 Qwen3.5-2B 的本地 GUI 动作模型，读取无障碍控件或截图。权重已按 Apache-2.0 发布，有 MLX、GGUF 与完整权重，最小 1.3 GB。 |
 | [facebookresearch/Omnistream](https://github.com/facebookresearch/Omnistream) | <a href="https://realtimeagents.org/skydive-index/?project=facebookresearch%2FOmnistream">▶&nbsp;Demo</a> | Meta 和约翰斯·霍普金斯大学的训练代码，让全模态模型在画面进行中回答语音请求，附训练数据和基准。采用非商业许可证；训练好的权重尚未公开。（[项目主页](https://xingruiwang.github.io/projects/omnistream/)、[论文](https://arxiv.org/abs/2612.31986)、[数据](https://huggingface.co/collections/RyanWW/omnistream-6b2ec3597f2cb348ec6abc63)） |
-| [sunggukcha/tickcua](https://github.com/sunggukcha/tickcua) | <a href="https://sunggukcha.github.io/tickcua/">▶&nbsp;Demo</a> | 拥有 20 万个参数的视觉策略，能记住短暂出现的告警，并在列表重新排序后点击对应的任务。[训练代码](https://huggingface.co/sungguk/TickCUA-0.2M) |
+| [sunggukcha/tickcua](https://github.com/sunggukcha/tickcua) | <a href="https://realtimeagents.org/skydive-index/?project=sunggukcha%2Ftickcua"><img src="https://realtimeagents.org/skydive-index/sunggukcha--tickcua.webp" width="260" alt="TickCUA demo"></a> | 拥有 20 万个参数的视觉策略，能记住短暂出现的告警，并在列表重新排序后点击对应的任务。（[项目主页](https://sunggukcha.github.io/tickcua/)、[论文](https://arxiv.org/abs/2612.44286)、[训练代码](https://huggingface.co/sungguk/TickCUA-0.2M)） |
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 
