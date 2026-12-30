@@ -6,7 +6,7 @@
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-Browse_all-2370cd?style=flat-square" alt="Skydive Index Browse all"></a>
   <a href="#desktop-agents"><img src="https://img.shields.io/badge/agents-174-0f172a?style=flat-square" alt="agents 174"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_APIs-3-0f172a?style=flat-square" alt="realtime APIs 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-7-0f172a?style=flat-square" alt="benchmarks 7"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-16-0f172a?style=flat-square" alt="benchmarks 16"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/reverse_engineering-4-0f172a?style=flat-square" alt="reverse engineering 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/robotics-13-0f172a?style=flat-square" alt="robotics 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-Join-6a4ce2?style=flat-square" alt="Kordi Join"></a>
@@ -483,15 +483,24 @@ Parts that Skydive agents are assembled from: serving runtimes, computer-use dri
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>Benchmarks and Evaluations
 
-Benchmarks that score agents on tasks where timing decides success.
+Benchmarks that score agents on tasks where timing decides success, and general computer-use benchmarks that Skydive agents are also tested on.
 
 - [RealtimeAgents/Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - The first benchmark designed for long-horizon interactive computer-use tasks. Version 1.5 includes 15 challenging tasks on a computer screen, created from real-world scenarios in life, work and games, and tests both System 1 and System 2 capabilities. Skydive can consistently solve only 33.3% of them. ([Leaderboard](https://realtimeagents.org/leaderboard/), [Paper](https://arxiv.org/abs/2610.22155))
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - Sixty-five browser games, 15 of them in 3D, that keep running while the agent thinks, with a leaderboard.
 - [gstar-2026-team-project/QuickGameBench](https://github.com/gstar-2026-team-project/QuickGameBench) - Twenty realtime browser games lasting at most one minute each. Humans and agents receive the same streamed frames and use keyboard and mouse controls while the games keep running. ([Website](https://quickgamebench.com/), [Leaderboard](https://quickgamebench.com/leaderboard/), [Harbor dataset](https://hub.harborframework.com/datasets/gstar-2026-team-project/quick-game-bench))
+- [Skydive-Arena](https://huggingface.co/spaces/lxysl/skydive-arena) - Thirteen desktop tasks from the MiniSkydive team that keep running while the agent thinks, covering dynamic vision, sound, spoken collaboration and long-horizon memory. Runs offline in a browser. ([Code](https://github.com/MiG-NJU/MiniSkydive/tree/main/skydive-arena), [Paper](https://arxiv.org/abs/2612.35593))
+- [gym-anything/gym-anything-rt](https://github.com/gym-anything/gym-anything-rt) - One hundred real-time minigames with five difficulty levels, each paired with a version that does not need a real-time response, to separate the cost of acting in time from the difficulty of the task. ([Website](https://gym-anything.github.io/gym-anything-rt/), [Paper](https://arxiv.org/abs/2610.37567))
+- [THUSI-Lab/GameDojo](https://github.com/THUSI-Lab/GameDojo) - 120 boss encounters in 20 game environments, played in real time or with time paused, through computer-use or semantic actions. ([Website](https://gamedojo-benchmark.github.io/), [Paper](https://arxiv.org/abs/2611.30771), [Dataset](https://huggingface.co/datasets/THUSI-Lab/GameDojo))
+- [19PINE-AI/aoi](https://github.com/19PINE-AI/aoi) - DynaCU-Bench: 100 dynamic browser tasks that need video, audio or real-time interaction, such as meetings, phone calls and live dashboards. Comes with AOI, a layer that gives screenshot-based agents continuous sight and hearing. ([Website](https://01.me/research/aoi), [Paper](https://arxiv.org/abs/2606.29472))
 - [lexmount/livestage](https://github.com/lexmount/livestage) - Tests whether agents finish computer tasks and react correctly when interrupted by speech.
 - [XTRose29/RT-SAFE](https://github.com/XTRose29/RT-SAFE) - Tests whether embodied agents can navigate a simulated city safely while pedestrians and vehicles keep moving during inference. ([Website](https://xtrose29.github.io/RT-SAFE/), [Paper](https://arxiv.org/abs/2610.09294))
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - Lab robot and instrument tasks that screen agents run, with recorded trials and checks.
 - [0xtigerclaw/skybench](https://github.com/0xtigerclaw/skybench) - Compares Skydive and open-source computer-use agents on job applications and booking forms, with per-field scoring, time, cost and reproducible runs. ([Leaderboard](https://0xtigerclaw.github.io/skybench/))
+- [gameworld-project/GameWorld](https://github.com/gameworld-project/GameWorld) - 34 browser games and 170 tasks, scored from the state of the game, for computer-use agents and for multimodal models with semantic actions. ([Website](https://gameworld-project.github.io/), [Paper](https://arxiv.org/abs/2604.07429))
+- [convergence-ai/webgames](https://github.com/convergence-ai/webgames) - 150 short browser challenges that are easy for people and hard for agents, some of them testing real-time reactions. ([Paper](https://arxiv.org/abs/2502.18356), [Dataset](https://huggingface.co/datasets/convergence-ai/webgames))
+- [OS-Copilot/OS-Omni](https://github.com/OS-Copilot/OS-Omni) - 300 long-horizon tasks across Android, iOS, Linux, macOS, Windows and the web, including workflows that span a desktop and a phone. ([Website](https://os-copilot.github.io/OS-Omni-Home/), [Paper](https://arxiv.org/abs/2611.34232))
+- [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) - 369 open-ended tasks in real desktop applications. OSWorld-Verified is its corrected version. ([Website](https://os-world.github.io/), [Paper](https://arxiv.org/abs/2404.07972))
+- [Farama-Foundation/MiniWoB-plusplus](https://github.com/Farama-Foundation/MiniWoB-plusplus) - MiniWoB++: more than 100 small web interaction tasks, such as filling in forms and picking dates. ([Website](https://miniwob.farama.org/), [Paper](https://arxiv.org/abs/1802.08802))
 
 ### 🤖 <a name="embodied-and-robotics"></a>Embodied and Robotics
 

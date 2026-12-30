@@ -6,7 +6,7 @@
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-%E6%B5%8F%E8%A7%88%E5%85%A8%E9%83%A8-2370cd?style=flat-square" alt="Skydive Index 浏览全部"></a>
   <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-174-0f172a?style=flat-square" alt="agent 174"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" alt="实时模型接口 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-7-0f172a?style=flat-square" alt="基准 7"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-16-0f172a?style=flat-square" alt="基准 16"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/%E6%9C%BA%E5%99%A8%E4%BA%BA-13-0f172a?style=flat-square" alt="机器人 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
@@ -483,15 +483,24 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>基准与评测
 
-在"时机决定成败"的任务上给 agent 打分的基准。
+在"时机决定成败"的任务上给 agent 打分的基准，以及 Skydive 类 agent 也常用来测试的通用电脑操作基准。
 
 - [RealtimeAgents/Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - 首个面向长程交互式电脑操作任务的基准。1.5 版包含 15 个高难度的屏幕任务，取自生活、工作和游戏中的真实场景，同时考验 System 1 和 System 2 能力。Skydive 只能稳定解决其中的 33.3%。（[排行榜](https://realtimeagents.org/leaderboard/)、[论文](https://arxiv.org/abs/2610.22155)）
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 65 个浏览器游戏，其中 15 个是 3D，agent 思考时游戏照常进行，带排行榜。
 - [gstar-2026-team-project/QuickGameBench](https://github.com/gstar-2026-team-project/QuickGameBench) - 20 个实时浏览器游戏，每局不超过一分钟。人类与 agent 接收相同的实时画面，使用键盘和鼠标操作，游戏在 agent 思考时继续运行。（[网站](https://quickgamebench.com/)、[排行榜](https://quickgamebench.com/leaderboard/)、[Harbor 数据集](https://hub.harborframework.com/datasets/gstar-2026-team-project/quick-game-bench)）
+- [Skydive-Arena](https://huggingface.co/spaces/lxysl/skydive-arena) - MiniSkydive 团队的 13 个桌面任务，agent 思考时任务照常进行，涵盖动态视觉、声音、语音协作和长程记忆，可在浏览器中离线运行。（[代码](https://github.com/MiG-NJU/MiniSkydive/tree/main/skydive-arena)、[论文](https://arxiv.org/abs/2612.35593)）
+- [gym-anything/gym-anything-rt](https://github.com/gym-anything/gym-anything-rt) - 100 个实时小游戏，分五个难度，每个都配有不要求实时反应的对应版本，用来区分实时操作的代价和任务本身的难度。（[项目主页](https://gym-anything.github.io/gym-anything-rt/)、[论文](https://arxiv.org/abs/2610.37567)）
+- [THUSI-Lab/GameDojo](https://github.com/THUSI-Lab/GameDojo) - 20 个游戏环境中的 120 场 Boss 战，可实时进行或在思考时暂停，支持电脑操作和语义动作两种接口。（[项目主页](https://gamedojo-benchmark.github.io/)、[论文](https://arxiv.org/abs/2611.30771)、[数据集](https://huggingface.co/datasets/THUSI-Lab/GameDojo)）
+- [19PINE-AI/aoi](https://github.com/19PINE-AI/aoi) - DynaCU-Bench：100 个动态浏览器任务，需要看视频、听声音或实时互动，例如会议、电话和实时看板。同时提供 AOI，让基于截图的 agent 能持续看和听。（[项目主页](https://01.me/research/aoi)、[论文](https://arxiv.org/abs/2606.29472)）
 - [lexmount/livestage](https://github.com/lexmount/livestage) - 测试 agent 能否完成电脑任务，并在被语音打断时正确反应。
 - [XTRose29/RT-SAFE](https://github.com/XTRose29/RT-SAFE) - 评测具身智能体能否在模拟城市中安全导航。智能体推理时，行人和车辆仍在移动。（[项目主页](https://xtrose29.github.io/RT-SAFE/)、[论文](https://arxiv.org/abs/2610.09294)）
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - 由操作屏幕的 agent 完成的实验室机器人和仪器任务，附录像和检查。
 - [0xtigerclaw/skybench](https://github.com/0xtigerclaw/skybench) - 用求职申请和预约表单比较 Skydive 与开源电脑操作 agent，公开逐字段评分、用时、成本及可复现运行记录。（[排行榜](https://0xtigerclaw.github.io/skybench/)）
+- [gameworld-project/GameWorld](https://github.com/gameworld-project/GameWorld) - 34 个浏览器游戏、170 个任务，按游戏状态评分，既可测电脑操作 agent，也可测使用语义动作的多模态模型。（[项目主页](https://gameworld-project.github.io/)、[论文](https://arxiv.org/abs/2604.07429)）
+- [convergence-ai/webgames](https://github.com/convergence-ai/webgames) - 150 个简短的浏览器挑战，对人容易、对 agent 困难，其中一部分考验实时反应。（[论文](https://arxiv.org/abs/2502.18356)、[数据集](https://huggingface.co/datasets/convergence-ai/webgames)）
+- [OS-Copilot/OS-Omni](https://github.com/OS-Copilot/OS-Omni) - 覆盖 Android、iOS、Linux、macOS、Windows 和网页的 300 个长程任务，包括横跨电脑和手机的工作流。（[项目主页](https://os-copilot.github.io/OS-Omni-Home/)、[论文](https://arxiv.org/abs/2611.34232)）
+- [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) - 真实桌面应用中的 369 个开放式任务。OSWorld-Verified 是其修正版。（[项目主页](https://os-world.github.io/)、[论文](https://arxiv.org/abs/2404.07972)）
+- [Farama-Foundation/MiniWoB-plusplus](https://github.com/Farama-Foundation/MiniWoB-plusplus) - MiniWoB++：100 多个小型网页交互任务，例如填写表单和选择日期。（[项目主页](https://miniwob.farama.org/)、[论文](https://arxiv.org/abs/1802.08802)）
 
 ### 🤖 <a name="embodied-and-robotics"></a>具身与机器人
 
