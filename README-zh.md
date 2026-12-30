@@ -32,7 +32,7 @@
 
 **2026-12-30**
 
-- 🎉 [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os)（运行 Claude Opus 5.5 + Claude Opus 5.6 + Jev 1.16）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 上的解决率达到 53.3%，成为 Skydive Index 上表现最好的 agent！它的表现超过 OpenAI 的 Skydive，成本只有其约 1/8，token 用量只有其约 1/10！
+- 🎉 [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os)（运行 Claude Opus 5.5 + Claude Opus 5.6 + Jev 1.16）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 上的解决率达到 55.6%，成为 Skydive Index 上表现最好的 agent！它的表现超过 OpenAI 的 Skydive，成本只有其约 1/8，token 用量只有其约 1/10！
 - 新收录 [Blood Fall](https://github.com/rchasman/blood-fall)，用语音或文字操作 Mac。语音识别和规划都可以在 Mac 本机运行，也可以用云端模型。作者在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 公开测试站上跑了三次，15 个任务分别通过 [8](https://arena.realtimeagents.org/results/34af6c4f471d41ec)、[6](https://arena.realtimeagents.org/results/1d762a00d7f561f6) 和 [10](https://arena.realtimeagents.org/results/8b16d11a7e8a7ffc) 个；开发时用的也是这些任务。目前需要从源码构建。（[报告](https://github.com/rchasman/blood-fall/blob/main/docs/realtime-bench-1.5-report.md)）
 - 开放模型新收录 [TickCUA](https://github.com/sunggukcha/tickcua)。它只有 20 万个参数，能记住任务列表里短暂出现的告警，在列表重新排序后点击正确的任务，可直接在浏览器里运行。（[演示](https://sunggukcha.github.io/tickcua/)、[论文](https://arxiv.org/abs/2612.44286)）
 - [基准](https://github.com/RealtimeAgents/awesome-skydive-agents#benchmarks-and-evaluations)从 7 个增加到 17 个，新增 Skydive-Arena、Gym-Anything-RT、GameDojo、DynaCU-Bench 等，以及 [AICC Bench](https://github.com/sunggukcha/aicc-bench)，它测试语音助手能否在需要时检索并及时回答。
