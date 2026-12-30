@@ -462,6 +462,7 @@
 | [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) | — | 9B 开放权重，根据屏幕画面每秒约三次操作鼠标和键盘。 |
 | [xyrod6/Sleight-2B](https://huggingface.co/xyrod6/Sleight-2B) | <a href="https://realtimeagents.org/skydive-index/?project=xyrod6%2FSleight-2B"><img src="https://realtimeagents.org/skydive-index/xyrod6--sleight-2b.webp" width="260" alt="Sleight-2B architecture"></a> | 基于 Qwen3.5-2B 的本地 GUI 动作模型，读取无障碍控件或截图。权重已按 Apache-2.0 发布，有 MLX、GGUF 与完整权重，最小 1.3 GB。 |
 | [facebookresearch/Omnistream](https://github.com/facebookresearch/Omnistream) | <a href="https://realtimeagents.org/skydive-index/?project=facebookresearch%2FOmnistream">▶&nbsp;Demo</a> | Meta 和约翰斯·霍普金斯大学的训练代码，让全模态模型在画面进行中回答语音请求，附训练数据和基准。采用非商业许可证；训练好的权重尚未公开。（[项目主页](https://xingruiwang.github.io/projects/omnistream/)、[论文](https://arxiv.org/abs/2612.31986)、[数据](https://huggingface.co/collections/RyanWW/omnistream-6b2ec3597f2cb348ec6abc63)） |
+| [sunggukcha/tickcua](https://github.com/sunggukcha/tickcua) | <a href="https://sunggukcha.github.io/tickcua/">▶&nbsp;Demo</a> | 拥有 20 万个参数的视觉策略，能记住短暂出现的告警，并在列表重新排序后点击对应的任务。[训练代码](https://huggingface.co/sungguk/TickCUA-0.2M) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 
@@ -501,6 +502,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 - [OS-Copilot/OS-Omni](https://github.com/OS-Copilot/OS-Omni) - 覆盖 Android、iOS、Linux、macOS、Windows 和网页的 300 个长程任务，包括横跨电脑和手机的工作流。（[项目主页](https://os-copilot.github.io/OS-Omni-Home/)、[论文](https://arxiv.org/abs/2611.34232)）
 - [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) - 真实桌面应用中的 369 个开放式任务。OSWorld-Verified 是其修正版。（[项目主页](https://os-world.github.io/)、[论文](https://arxiv.org/abs/2404.07972)）
 - [Farama-Foundation/MiniWoB-plusplus](https://github.com/Farama-Foundation/MiniWoB-plusplus) - MiniWoB++：100 多个小型网页交互任务，例如填写表单和选择日期。（[项目主页](https://miniwob.farama.org/)、[论文](https://arxiv.org/abs/1802.08802)）
+- [sunggukcha/aicc-bench](https://github.com/sunggukcha/aicc-bench) - AICC Bench 测试全双工语音助手能否在缺少证据时发起检索，并在规定时间内说出正确答案。（[论文](https://arxiv.org/abs/2612.30293)、[代码和数据](https://huggingface.co/datasets/sungguk/aicc-bench)）
 
 ### 🤖 <a name="embodied-and-robotics"></a>具身与机器人
 

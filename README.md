@@ -462,6 +462,7 @@ Open weights trained to watch, listen and act at the same time, or the code to t
 | [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) | — | 9B open weights that steer mouse and keys from screen frames about three times a second. |
 | [xyrod6/Sleight-2B](https://huggingface.co/xyrod6/Sleight-2B) | <a href="https://realtimeagents.org/skydive-index/?project=xyrod6%2FSleight-2B"><img src="https://realtimeagents.org/skydive-index/xyrod6--sleight-2b.webp" width="260" alt="Sleight-2B architecture"></a> | Qwen3.5-2B fine-tune for local GUI actions from accessibility controls or screenshots. Weights are out as MLX, GGUF and full weights under Apache-2.0, from 1.3 GB. |
 | [facebookresearch/Omnistream](https://github.com/facebookresearch/Omnistream) | <a href="https://realtimeagents.org/skydive-index/?project=facebookresearch%2FOmnistream">▶&nbsp;Demo</a> | Code from Meta and Johns Hopkins that trains omni-modal models to answer requests spoken while a scene unfolds, with training data and a benchmark. Non-commercial license; the trained weights are not public yet. ([Website](https://xingruiwang.github.io/projects/omnistream/), [Paper](https://arxiv.org/abs/2612.31986), [Data](https://huggingface.co/collections/RyanWW/omnistream-6b2ec3597f2cb348ec6abc63)) |
+| [sunggukcha/tickcua](https://github.com/sunggukcha/tickcua) | <a href="https://sunggukcha.github.io/tickcua/">▶&nbsp;Demo</a> | A 0.2M-parameter visual policy that remembers a brief alert and clicks the matching job after the list is sorted. [Training code](https://huggingface.co/sungguk/TickCUA-0.2M) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>Realtime Model APIs
 
@@ -501,6 +502,7 @@ Benchmarks that score agents on tasks where timing decides success, and general 
 - [OS-Copilot/OS-Omni](https://github.com/OS-Copilot/OS-Omni) - 300 long-horizon tasks across Android, iOS, Linux, macOS, Windows and the web, including workflows that span a desktop and a phone. ([Website](https://os-copilot.github.io/OS-Omni-Home/), [Paper](https://arxiv.org/abs/2611.34232))
 - [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) - 369 open-ended tasks in real desktop applications. OSWorld-Verified is its corrected version. ([Website](https://os-world.github.io/), [Paper](https://arxiv.org/abs/2404.07972))
 - [Farama-Foundation/MiniWoB-plusplus](https://github.com/Farama-Foundation/MiniWoB-plusplus) - MiniWoB++: more than 100 small web interaction tasks, such as filling in forms and picking dates. ([Website](https://miniwob.farama.org/), [Paper](https://arxiv.org/abs/1802.08802))
+- [sunggukcha/aicc-bench](https://github.com/sunggukcha/aicc-bench) - AICC Bench tests whether a full-duplex voice assistant searches when it needs evidence and speaks the correct answer by each deadline. ([Paper](https://arxiv.org/abs/2612.30293), [Code and data](https://huggingface.co/datasets/sungguk/aicc-bench))
 
 ### 🤖 <a name="embodied-and-robotics"></a>Embodied and Robotics
 
