@@ -6,7 +6,7 @@
   <a href="https://realtimeagents.org/skydive-index/"><img src="https://img.shields.io/badge/Skydive_Index-%E6%B5%8F%E8%A7%88%E5%85%A8%E9%83%A8-2370cd?style=flat-square" alt="Skydive Index 浏览全部"></a>
   <a href="#desktop-agents"><img src="https://img.shields.io/badge/agent-175-0f172a?style=flat-square" alt="agent 175"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" alt="实时模型接口 3"></a>
-  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-17-0f172a?style=flat-square" alt="基准 17"></a>
+  <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-18-0f172a?style=flat-square" alt="基准 18"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/%E6%9C%BA%E5%99%A8%E4%BA%BA-13-0f172a?style=flat-square" alt="机器人 13"></a><br>
   <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
@@ -32,6 +32,7 @@
 
 **2026-12-30**
 
+- 🌊 我们发布了 [Tide](https://github.com/RealtimeAgents/tide)，全面测试 Skydive agents 的框架。Real desktops：真人日常使用的原生 macOS 环境，复杂的窗口叠加和切换，桌面内容实时变化。Real interaction：自动模拟真人和 agent 语音交互，持续追问、中途打断、随时改需求。Real winner：所有 Skydive agents 都能接进来比。目前已接好 20+ agents 和 15+ benchmarks，macOS、Windows、Linux 三端都能测。
 - 🎉 [Personal Agent OS](https://github.com/coderexpert123/personal-agent-os)（运行 Claude Opus 5.5 + Claude Opus 5.6 + Jev 1.16）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 上的解决率达到 55.6%，成为 Skydive Index 上表现最好的 agent！它的表现超过 OpenAI 的 Skydive，成本只有其约 1/8，token 用量只有其约 1/10！
 - 新收录 [Blood Fall](https://github.com/rchasman/blood-fall)，用语音或文字操作 Mac。语音识别和规划都可以在 Mac 本机运行，也可以用云端模型。作者在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 公开测试站上跑了三次，15 个任务分别通过 [8](https://arena.realtimeagents.org/results/34af6c4f471d41ec)、[6](https://arena.realtimeagents.org/results/1d762a00d7f561f6) 和 [10](https://arena.realtimeagents.org/results/8b16d11a7e8a7ffc) 个；开发时用的也是这些任务。目前需要从源码构建。（[报告](https://github.com/rchasman/blood-fall/blob/main/docs/realtime-bench-1.5-report.md)）
 - 开放模型新收录 [TickCUA](https://github.com/sunggukcha/tickcua)。它只有 20 万个参数，能记住任务列表里短暂出现的告警，在列表重新排序后点击正确的任务，可直接在浏览器里运行。（[演示](https://sunggukcha.github.io/tickcua/)、[论文](https://arxiv.org/abs/2612.44286)）
@@ -502,6 +503,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 在"时机决定成败"的任务上给 agent 打分的基准，以及 Skydive 类 agent 也常用来测试的通用电脑操作基准。
 
 - [RealtimeAgents/Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - 首个面向长程交互式电脑操作任务的基准。1.5 版包含 15 个高难度的屏幕任务，取自生活、工作和游戏中的真实场景，同时考验 System 1 和 System 2 能力。Skydive 只能稳定解决其中的 33.3%。（[排行榜](https://realtimeagents.org/leaderboard/)、[论文](https://arxiv.org/abs/2610.22155)）
+- [RealtimeAgents/tide](https://github.com/RealtimeAgents/tide) - 全面测试 Skydive agents 的框架。Real desktops：真人日常使用的原生 macOS 环境，复杂的窗口叠加和切换，桌面内容实时变化。Real interaction：自动模拟真人和 agent 语音交互，持续追问、中途打断、随时改需求。Real winner：所有 Skydive agents 都能接进来比。目前已接好 20+ agents 和 15+ benchmarks，macOS、Windows、Linux 三端都能测。
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 65 个浏览器游戏，其中 15 个是 3D，agent 思考时游戏照常进行，带排行榜。
 - [gstar-2026-team-project/QuickGameBench](https://github.com/gstar-2026-team-project/QuickGameBench) - 20 个实时浏览器游戏，每局不超过一分钟。人类与 agent 接收相同的实时画面，使用键盘和鼠标操作，游戏在 agent 思考时继续运行。（[网站](https://quickgamebench.com/)、[排行榜](https://quickgamebench.com/leaderboard/)、[Harbor 数据集](https://hub.harborframework.com/datasets/gstar-2026-team-project/quick-game-bench)）
 - [Skydive-Arena](https://huggingface.co/spaces/lxysl/skydive-arena) - MiniSkydive 团队的 13 个桌面任务，agent 思考时任务照常进行，涵盖动态视觉、声音、语音协作和长程记忆，可在浏览器中离线运行。（[代码](https://github.com/MiG-NJU/MiniSkydive/tree/main/skydive-arena)、[论文](https://arxiv.org/abs/2612.35593)）
