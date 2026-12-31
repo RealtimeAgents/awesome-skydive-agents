@@ -30,6 +30,23 @@
 
 ## 🔥 <a name="news"></a>动态
 
+**2026-12-31**
+
+- [Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) 发布 env-1.5.1，修正了 Nightbell 这一个任务的评分：正确的页面一发送就算通过。如果你用 env-1.5 时 Nightbell 没有通过，请重跑这个任务；其余 14 个任务不受影响。（[发布说明](https://github.com/RealtimeAgents/Realtime-Bench/releases/tag/env-1.5.1)）
+- 客户端与集成新收录 [Focus Trail](https://github.com/yozeg/skydive-focus-trail)，一个 Mac 任务面板，切换任务时保留最后的笔记，并提醒该回到哪件事。官方 Skydive 可以用简短的文字命令操作它，Codex 和 Claude Code 可以通过 MCP 使用。需要 Apple 芯片和 macOS 26。
+- Valen-Team 的 Open Skydive 从 v0.7.1 起改名为 [Valen Skydive](https://github.com/Valen-Team/Valen-Skydive)。已安装的版本可以直接升级，设置和密钥都会保留。
+- [openSkydive](https://github.com/ThinkFlowLab/openSkydive) 发布 v0.4.0，更多窗口、网页、系统设置和文件命令不用调用模型就能执行。默认模式在关闭窗口前不再询问，也会直接输入你写在请求里的密码；安全模式会先询问。
+- [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.6.0，确认操作的时间从 3 秒延长到 10 秒，并能等待控件出现或消失。在它自己的 macOS 测试中，412 次运行通过 384 次，误报成功 1 次；在 25 个更难的跨应用流程上，有效运行通过一半。
+- [Dardo](https://github.com/manurueda/dardo) 发布 v0.6.0 和 v0.6.1，除 Claude 外，还可以用 ChatGPT 订阅、其他服务的密钥或本机模型来思考。可以设为只在按住 Control 时收听，也能朗读回答。
+- [Benson](https://github.com/kenveroworks/benson) 发布 v2.1.0，在 Mac 和 Windows 上可以把文件、图片或文字拖到它的栏上提问；Windows 和 Linux 也能生成图片；在 Windows 上打开应用不用再等模型。
+- [TerpPilot](https://github.com/OnlyTerp/TerpPilot) 发布 Windows 版 v0.5.4，登录前就能执行简短命令，可用语音操作 Roblox Studio、Godot 和 Blender，退款和付款前会先询问。v0.5.3 可能不经询问就发出退款。
+- [Kalino](https://github.com/anycua/kalino) 发布 v0.2.4 和 v0.2.5，新增显示它听到和正在做什么的浮动岛，支持多显示器和云端语音识别，并提供 Intel Mac 和 GNOME Wayland 的预览支持。
+- [starfall](https://github.com/isonlycoolie/starfall) 发布 v0.4.0，可以在画板上边画边讲解一个主题，用你自己的笔记出考题，还能盯着一个窗口按简单规则操作，不用每次都问模型。
+
+<details>
+<summary>更早的动态</summary>
+<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
+
 **2026-12-30**
 
 - 🌊 我们发布了 [Tide](https://github.com/RealtimeAgents/tide)，全面测试 Skydive agents 的框架。Real desktops：真人日常使用的原生 macOS 环境，复杂的窗口叠加和切换，桌面内容实时变化。Real interaction：自动模拟真人和 agent 语音交互，持续追问、中途打断、随时改需求。Real winner：所有 Skydive agents 都能接进来比。目前已接好 20+ agents 和 15+ benchmarks，macOS、Windows、Linux 三端都能测。
@@ -39,15 +56,11 @@
 - [基准](https://github.com/RealtimeAgents/awesome-skydive-agents#benchmarks-and-evaluations)从 7 个增加到 17 个，新增 Skydive-Arena、Gym-Anything-RT、GameDojo、DynaCU-Bench 等，以及 [AICC Bench](https://github.com/sunggukcha/aicc-bench)，它测试语音助手能否在需要时检索并及时回答。
 - [Freefall](https://github.com/walidboulanouar/freefall) 发布 v0.5.0，共享整个屏幕时会明确显示，报告成功前会先确认网页已打开或文件已保存。它自己的 macOS 测试 412 次通过 380 次，误报成功 1 次。
 - [OpenSky](https://github.com/saadkamal/opensky) 发布 v0.9.21，可以用语音回答它的确认问题：每次要说出一个新的数字，视频里的声音就无法批准付款。Linux 版下载后即可使用语音，也可以用“Hey Opensky”唤醒。
-- [Open Skydive](https://github.com/Valen-Team/open-skydive) 发布 v0.7.0，用小巧的悬浮栏取代原来的大工作台，可选自动执行、每步确认或仅做指引，并能把任务存为工作流。云端实时语音已移除。
+- [Open Skydive](https://github.com/Valen-Team/Valen-Skydive) 发布 v0.7.0，用小巧的悬浮栏取代原来的大工作台，可选自动执行、每步确认或仅做指引，并能把任务存为工作流。云端实时语音已移除。
 - [Benson](https://github.com/kenveroworks/benson) 发布 v2.0.0，新增小动画和指出点击位置的标注、可自行开启的自动记忆，Mac 上还能生成图片。给人发消息前会先让你确认。
 - [Open Voice Cursor](https://github.com/voice-cursor/open-voice-cursor) 发布 v0.3.0 和 v0.3.1，可以用语音与 Codex、Claude Code 和 Orca 沟通，不会替你批准请求，并在 agent 完成或需要你时提醒。
 - [Droid](https://github.com/AlexanderDetkov/droid) 发布 v0.14，可用 Google 账号使用 Gemini，各模型共享同一份记忆，并修复了 ChatGPT 无法操作手机的问题。
 - [SGLang-Omni](https://github.com/sgl-project/sglang-omni) 支持 MiniCPM-o 5.5，包括原生全双工语音和对话中的工具调用，可用单卡或多卡运行。
-
-<details>
-<summary>更早的动态</summary>
-<!-- Keep every entry, back to the release of Skydive on 2026-12-14: one heading a day, older days move here and are never deleted. -->
 
 **2026-12-29**
 
@@ -213,7 +226,7 @@
 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup)<br>![stars](https://img.shields.io/github/stars/web-casa/divemakeup?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/web-casa/divemakeup?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=web-casa%2Fdivemakeup"><img src="https://realtimeagents.org/skydive-index/web-casa--divemakeup.webp" width="260" alt="divemakeup demo"></a> | Go | 🍎 🪟 🐧 | Qwen, Gemini Live, OpenAI, Ollama |
 | [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive)<br>![stars](https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=MiG-NJU%2FMiniSkydive"><img src="https://realtimeagents.org/skydive-index/mig-nju--miniskydive.webp" width="260" alt="MiniSkydive demo"></a> | Python | 🍎 🪟 🐧 📱 | 任意 OpenAI 兼容接口 |
 | [starixs/SeedDive](https://github.com/starixs/SeedDive)<br>![stars](https://img.shields.io/github/stars/starixs/SeedDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/starixs/SeedDive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=starixs%2FSeedDive">▶&nbsp;Demo</a> | Python | 🍎 🪟 | 豆包 Seed；自编译版可用任意密钥或本地模型 |
-| [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)<br>![stars](https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Valen-Team/open-skydive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=Valen-Team%2Fopen-skydive"><img src="https://realtimeagents.org/skydive-index/valen-team--open-skydive.webp" width="260" alt="open-skydive demo"></a> | JavaScript | 🍎 🪟 🐧 | DeepSeek Vision; OpenAI; 自定义接口 |
+| [Valen-Team/Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive)<br>![stars](https://img.shields.io/github/stars/Valen-Team/Valen-Skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Valen-Team/Valen-Skydive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=Valen-Team%2FValen-Skydive"><img src="https://realtimeagents.org/skydive-index/valen-team--valen-skydive.webp" width="260" alt="Valen-Skydive demo"></a> | JavaScript | 🍎 🪟 🐧 | DeepSeek Vision; OpenAI; 自定义接口 |
 | [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive)<br>![stars](https://img.shields.io/github/stars/jd-opensource/AnyDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/jd-opensource/AnyDive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=jd-opensource%2FAnyDive"><img src="https://realtimeagents.org/skydive-index/jd-opensource--anydive.webp" width="260" alt="AnyDive demo"></a> | JavaScript | 🍎 🪟 🐧 📱 | OpenAI 或任意 OpenAI 兼容视觉模型 |
 | [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)<br>![stars](https://img.shields.io/github/stars/EschatiaLabs/localdive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/EschatiaLabs/localdive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=EschatiaLabs%2Flocaldive"><img src="https://realtimeagents.org/skydive-index/eschatialabs--localdive.webp" width="260" alt="localdive demo"></a> | Python | 🍎 🪟 🐧 | 仅本地（Ollama） |
 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive)<br>![stars](https://img.shields.io/github/stars/icodehq/icode-dive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/icodehq/icode-dive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=icodehq%2Ficode-dive"><img src="https://realtimeagents.org/skydive-index/icodehq--icode-dive.webp" width="260" alt="icode-dive demo"></a> | Go | 🍎 🪟 🐧 | 默认 MiniMax；可选 Qwen-Omni-Realtime、Gemini Live |
@@ -439,7 +452,7 @@
 | [plazatm/skydive-jarvis-voice](https://github.com/plazatm/skydive-jarvis-voice)<br>![stars](https://img.shields.io/github/stars/plazatm/skydive-jarvis-voice?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/plazatm/skydive-jarvis-voice?style=flat-square&label=updated) | — | Swift | 念出官方 Skydive 的回复，人走开时让它停下 | 🍎 |
 | [portpowered/Wifedive](https://github.com/portpowered/Wifedive)<br>![stars](https://img.shields.io/github/stars/portpowered/Wifedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/portpowered/Wifedive?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=portpowered%2FWifedive"><img src="https://realtimeagents.org/skydive-index/portpowered--wifedive.webp" width="260" alt="Wifedive demo"></a> | Rust | 接 Skydive 服务的 Windows 客户端，按游戏循环的方式降低延迟，带虚拟形象 | 🪟 |
 | [xfey/skydive-skills](https://github.com/xfey/skydive-skills)<br>![stars](https://img.shields.io/github/stars/xfey/skydive-skills?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/xfey/skydive-skills?style=flat-square&label=updated) | — | Python | 66 个应用的 4,186 篇操作指南，供 Skydive 工作时查阅 | 🍎 |
-| [yozeg/skydive-focus-trail](https://github.com/yozeg/skydive-focus-trail)<br>![stars](https://img.shields.io/github/stars/yozeg/skydive-focus-trail?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yozeg/skydive-focus-trail?style=flat-square&label=updated) | <a href="https://github.com/yozeg/skydive-focus-trail/blob/main/docs/Focus-Trail-Demo.gif">▶&nbsp;Demo</a> | Swift | 已公证的 macOS 专注追踪器（内置 PostgreSQL 16），支持 /back 任务栈、安全草稿投递、Skydive 监听看门狗、Codex 2.0 与 20 个 MCP 工具 | 🍎 |
+| [yozeg/skydive-focus-trail](https://github.com/yozeg/skydive-focus-trail)<br>![stars](https://img.shields.io/github/stars/yozeg/skydive-focus-trail?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yozeg/skydive-focus-trail?style=flat-square&label=updated) | <a href="https://realtimeagents.org/skydive-index/?project=yozeg%2Fskydive-focus-trail"><img src="https://realtimeagents.org/skydive-index/yozeg--skydive-focus-trail.webp" width="260" alt="skydive-focus-trail demo"></a> | Swift | 切换任务时记住做到哪里的 Mac 面板，Skydive 可用简短的文字命令操作 | 🍎 |
 
 ### 🔬 <a name="reverse-engineering"></a>逆向分析
 
