@@ -29,6 +29,10 @@
 
 ## 🔥 <a name="news"></a>动态
 
+**2027-01-01**
+
+- 🎉 [Bloodfall](https://github.com/rchasman/blood-fall)（100% 纯 Blood 0.0.28、9.4 MB 签名 macOS 应用、0 个内置动态库）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 的三次连续 v3 官方评测中达到 **66.7% Pass@1（30/45）** 和 **53.3% Pass^3（8/15）**（[9/15](https://arena.realtimeagents.org/results/9067d1255d49a528)、[9/15](https://arena.realtimeagents.org/results/407392a6d1f15285)、[12/15](https://arena.realtimeagents.org/results/fa96529bad1bc504)；Work 100%、Web 93.3%、2.27 s/步、0 次未计费调用），具备 Jev System-One 多模式路由、类型化 `SurfaceMode` ADT、`NewsLog` 推理期差分流、三区 `on judge` 语义观察器、36 ms AX 白名单 `SCStream` 截屏与 41.6 ms 本机 Metal Qwen3-ASR。（[报告](https://github.com/rchasman/blood-fall/blob/main/docs/realtime-bench-1.5-report.md)、[官网](https://blood-fall.vercel.app/)）
+
 **2026-12-31**
 
 - [Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) 发布 env-1.5.1，修正了 Nightbell 这一个任务的评分：正确的页面一发送就算通过。如果你用 env-1.5 时 Nightbell 没有通过，请重跑这个任务；其余 14 个任务不受影响。（[发布说明](https://github.com/RealtimeAgents/Realtime-Bench/releases/tag/env-1.5.1)）

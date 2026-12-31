@@ -29,6 +29,10 @@ To see rankings, browse the full list, or filter by platform, local models or de
 
 ## 🔥 <a name="news"></a>News
 
+**2027-01-01**
+
+- 🎉 [Bloodfall](https://github.com/rchasman/blood-fall) (100% Pure Blood 0.0.28, 9.4 MB signed macOS app, 0 vendored dylibs) reaches **66.7% Pass@1 (30/45)** and **53.3% Pass^3 (8/15)** on [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) across three linked v3 runs ([9/15](https://arena.realtimeagents.org/results/9067d1255d49a528), [9/15](https://arena.realtimeagents.org/results/407392a6d1f15285), [12/15](https://arena.realtimeagents.org/results/fa96529bad1bc504); 100% Work, 93.3% Web, 2.27 s/step, 0 uncounted calls), with Jev System-One regime routing, typed `SurfaceMode` ADT, `NewsLog` diff-during-inference, three-zone `on judge` watchers, 36 ms AX-allowlisted `SCStream` capture, and 41.6 ms on-device Metal Qwen3-ASR. ([Report](https://github.com/rchasman/blood-fall/blob/main/docs/realtime-bench-1.5-report.md), [Website](https://blood-fall.vercel.app/))
+
 **2026-12-31**
 
 - [Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) releases env-1.5.1, which corrects the grading of one task, Nightbell. A correct page now counts as soon as it is sent. If Nightbell failed in your run on env-1.5, run it again. The other 14 tasks are not affected. ([Release](https://github.com/RealtimeAgents/Realtime-Bench/releases/tag/env-1.5.1))
