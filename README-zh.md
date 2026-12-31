@@ -32,6 +32,7 @@
 **2026-12-31**
 
 - [Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) 发布 env-1.5.1，修正了 Nightbell 这一个任务的评分：正确的页面一发送就算通过。如果你用 env-1.5 时 Nightbell 没有通过，请重跑这个任务；其余 14 个任务不受影响。（[发布说明](https://github.com/RealtimeAgents/Realtime-Bench/releases/tag/env-1.5.1)）
+- 开放模型新收录阿里巴巴 Accio 团队的 [SkyCUA](https://github.com/Accio-org/SkyCUA)。常规点击和按键一次前向就给出，只在难的步骤停下来思考。在作者自己的测试里，27B 模型完成了 50 个 OSWorld 任务中的 65.6%，它所基于的 Qwen3.8-27B 为 57.6%，模型用时约为后者的四分之一；在 22 个 WebGames 任务上更快，但完成率较低，为 54.5% 对 63.6%。27B 权重、训练数据和代码已按 Apache-2.0 公开。（[项目主页](https://accio-org.github.io/SkyCUA/)、[论文](https://arxiv.org/abs/2612.48821)、[权重](https://huggingface.co/Accio-Lab/SkyCUA-27B)）
 - 客户端与集成新收录 [Focus Trail](https://github.com/yozeg/skydive-focus-trail)，一个 Mac 任务面板，切换任务时保留最后的笔记，并提醒该回到哪件事。官方 Skydive 可以用简短的文字命令操作它，Codex 和 Claude Code 可以通过 MCP 使用。需要 Apple 芯片和 macOS 26。
 - Valen-Team 的 Open Skydive 从 v0.7.1 起改名为 [Valen Skydive](https://github.com/Valen-Team/Valen-Skydive)。已安装的版本可以直接升级，设置和密钥都会保留。
 - [openSkydive](https://github.com/ThinkFlowLab/openSkydive) 发布 v0.4.0，更多窗口、网页、系统设置和文件命令不用调用模型就能执行。默认模式在关闭窗口前不再询问，也会直接输入你写在请求里的密码；安全模式会先询问。
@@ -486,6 +487,7 @@
 | 项目 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;演&#8288;示&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 做什么 |
 | --- | --- | --- |
 | [AmphionTeam/AmphionLive](https://github.com/AmphionTeam/AmphionLive) | <a href="https://realtimeagents.org/skydive-index/?project=AmphionTeam%2FAmphionLive"><img src="https://realtimeagents.org/skydive-index/amphionteam--amphionlive.webp" width="260" alt="AmphionLive demo"></a> | 开源的全双工语音模型和 harness；Mac 预览版可用语音操作 Chrome。 |
+| [Accio-org/SkyCUA](https://github.com/Accio-org/SkyCUA) | <a href="https://realtimeagents.org/skydive-index/?project=Accio-org%2FSkyCUA"><img src="https://realtimeagents.org/skydive-index/accio-org--skycua.webp" width="260" alt="SkyCUA demo"></a> | 阿里巴巴 Accio 团队的 27B 开放权重，常规点击和按键一次前向就给出，只在难的步骤停下来思考，附训练数据和代码。动作由你自己的程序执行。（[项目主页](https://accio-org.github.io/SkyCUA/)、[论文](https://arxiv.org/abs/2612.48821)、[权重](https://huggingface.co/Accio-Lab/SkyCUA-27B)、[数据](https://huggingface.co/datasets/Accio-Lab/SkyCUA-Data)） |
 | [wenfengwang/opendive](https://github.com/wenfengwang/opendive) | <a href="https://realtimeagents.org/skydive-index/?project=wenfengwang%2Fopendive"><img src="https://realtimeagents.org/skydive-index/wenfengwang--opendive.webp" width="260" alt="opendive demo"></a> | 训练和部署全双工 computer-use 模型的框架；自有模型尚未就绪。 |
 | [lose4578/skyduplex](https://github.com/lose4578/skyduplex) | <a href="https://realtimeagents.org/skydive-index/?project=lose4578%2Fskyduplex"><img src="https://realtimeagents.org/skydive-index/lose4578--skyduplex.webp" width="260" alt="skyduplex demo"></a> | 训练来边看屏幕流边操作的 Qwen 权重，附训练代码和一个小的 Mac 客户端。 |
 | [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) | — | 9B 开放权重，根据屏幕画面每秒约三次操作鼠标和键盘。 |
