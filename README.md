@@ -9,8 +9,7 @@
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmarks-18-0f172a?style=flat-square" alt="benchmarks 18"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/reverse_engineering-4-0f172a?style=flat-square" alt="reverse engineering 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/robotics-13-0f172a?style=flat-square" alt="robotics 13"></a><br>
-  <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-Join-6a4ce2?style=flat-square" alt="Kordi Join"></a>
-  <a href="#community"><img src="https://img.shields.io/badge/WeChat-Join-07c160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat Join"></a>
+  <a href="https://realtimeagents.org/join/?from=index-readme"><img src="https://img.shields.io/badge/Kordi-Join-6a4ce2?style=flat-square" alt="Kordi Join"></a>
   <a href="https://x.com/RealtimeAIAgent"><img src="https://img.shields.io/badge/X-@RealtimeAIAgent-191919?style=flat-square&logo=x&logoColor=white" alt="X @RealtimeAIAgent"></a>
   <a href="https://www.linkedin.com/company/realtimeagents"><img src="https://img.shields.io/badge/LinkedIn-Follow-0a66c2?style=flat-square" alt="LinkedIn Follow"></a>
 </p>
@@ -568,19 +567,10 @@ Collections about Skydive that others keep.
 
 ## 💬 <a name="community"></a>Community
 
-<table>
-<tr>
-<td align="center" width="200"><img src="https://raw.githubusercontent.com/RealtimeAgents/Realtime-Bench/main/docs/readme_assets/wechat-group.png" width="170" alt="QR code to join the WeChat group"><br><b>WeChat group</b></td>
-<td>
-
-- **Kordi:** [join the Realtime Agent group](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
+- **Kordi:** [join the Realtime Agent group](https://realtimeagents.org/join/?from=index-readme)
 - **X:** [@RealtimeAIAgent](https://x.com/RealtimeAIAgent)
 - **LinkedIn:** [Realtime Agents](https://www.linkedin.com/company/realtimeagents)
 - **Add a project:** [CONTRIBUTING](CONTRIBUTING.md)
-
-</td>
-</tr>
-</table>
 
 ## 🤝 <a name="contributing"></a>Contributing
 
@@ -589,7 +579,7 @@ Your contributions are always welcome! Here's how you can help:
 - **Add a project:** found an open-source Skydive agent, model or tool we missed? Open a pull request.
 - **Share news:** a release or result that changes how these agents work belongs in [News](#news).
 
-Please read the [contribution guidelines](CONTRIBUTING.md) first. You can also find us in the [Kordi community](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw).
+Please read the [contribution guidelines](CONTRIBUTING.md) first. To talk to us, [join our community](https://realtimeagents.org/join/?from=index-readme).
 
 Thanks to all [contributors](https://github.com/RealtimeAgents/awesome-skydive-agents/graphs/contributors)!
 

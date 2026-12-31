@@ -1,6 +1,6 @@
 # Contributing to Awesome Skydive Agents
 
-Contributions are welcome and encouraged! Whether you're fixing a typo, adding a new project, or suggesting improvements, your help is appreciated. You can also talk to us in the [Realtime Agent community on Kordi](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw).
+Contributions are welcome and encouraged! Whether you're fixing a typo, adding a new project, or suggesting improvements, your help is appreciated. To talk to us, [join our community](https://realtimeagents.org/join/?from=index-contributing).
 
 ## Scope
 
