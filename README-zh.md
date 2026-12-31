@@ -9,8 +9,7 @@
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-18-0f172a?style=flat-square" alt="基准 18"></a>
   <a href="#reverse-engineering"><img src="https://img.shields.io/badge/%E9%80%86%E5%90%91%E5%88%86%E6%9E%90-4-0f172a?style=flat-square" alt="逆向分析 4"></a>
   <a href="#embodied-and-robotics"><img src="https://img.shields.io/badge/%E6%9C%BA%E5%99%A8%E4%BA%BA-13-0f172a?style=flat-square" alt="机器人 13"></a><br>
-  <a href="https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
-  <a href="#community"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E5%8A%A0%E5%85%A5-07c160?style=flat-square&logo=wechat&logoColor=white" alt="微信 加入"></a>
+  <a href="https://realtimeagents.org/join/?from=index-readme"><img src="https://img.shields.io/badge/Kordi-%E5%8A%A0%E5%85%A5-6a4ce2?style=flat-square" alt="Kordi 加入"></a>
   <a href="https://x.com/RealtimeAIAgent"><img src="https://img.shields.io/badge/X-@RealtimeAIAgent-191919?style=flat-square&logo=x&logoColor=white" alt="X @RealtimeAIAgent"></a>
   <a href="https://www.linkedin.com/company/realtimeagents"><img src="https://img.shields.io/badge/LinkedIn-%E5%85%B3%E6%B3%A8-0a66c2?style=flat-square" alt="LinkedIn 关注"></a>
 </p>
@@ -568,19 +567,10 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 
 ## 💬 <a name="community"></a>社区
 
-<table>
-<tr>
-<td align="center" width="200"><img src="https://raw.githubusercontent.com/RealtimeAgents/Realtime-Bench/main/docs/readme_assets/wechat-group.png" width="170" alt="微信群二维码"><br><b>微信群</b></td>
-<td>
-
-- **Kordi：**[加入 Realtime Agent 社群](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
+- **Kordi：**[加入 Realtime Agent 社群](https://realtimeagents.org/join/?from=index-readme)
 - **X：**[@RealtimeAIAgent](https://x.com/RealtimeAIAgent)
 - **LinkedIn：**[Realtime Agents](https://www.linkedin.com/company/realtimeagents)
 - **补充项目：**[贡献指南](CONTRIBUTING.md)
-
-</td>
-</tr>
-</table>
 
 ## 🤝 <a name="contributing"></a>参与贡献
 
@@ -589,7 +579,7 @@ Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏�
 - **补充项目**：发现我们漏掉的开源 Skydive agent、模型或工具？直接提 pull request。
 - **提供动态**：改变这类 agent 做法的新版本或新结果，可以加到[动态](#news)里。
 
-提交前请先读[贡献指南](CONTRIBUTING.md)，也欢迎来 [Kordi 社群](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)交流。
+提交前请先读[贡献指南](CONTRIBUTING.md)，也欢迎[加入我们的社群](https://realtimeagents.org/join/?from=index-readme)交流。
 
 感谢所有[贡献者](https://github.com/RealtimeAgents/awesome-skydive-agents/graphs/contributors)！
 
