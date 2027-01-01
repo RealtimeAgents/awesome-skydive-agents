@@ -31,7 +31,7 @@
 
 **2027-01-01**
 
-- 🎉 [Bloodfall](https://github.com/rchasman/blood-fall)（此前以 Blood Fall 收录）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 上的解决率达到 66.7%，使用 GPT-6.3-Astra Fast、Claude Opus 5.5 Fast 和 Jev 1.16。三次运行在 15 个任务中分别通过 [9](https://arena.realtimeagents.org/results/9067d1255d49a528)、[9](https://arena.realtimeagents.org/results/407392a6d1f15285) 和 [12](https://arena.realtimeagents.org/results/fa96529bad1bc504) 个，其中 8 个任务三次都通过。此前最高的是 Personal Agent OS 的 55.6%。（[报告](https://github.com/rchasman/blood-fall/blob/main/docs/realtime-bench-1.5-report.md)、[官网](https://blood-fall.vercel.app/)）
+- 🎉 [Bloodfall](https://github.com/rchasman/blood-fall)（运行 GPT-6.3-Astra Fast + Claude Opus 5.5 Fast + Jev 1.16）在 [Realtime-Bench 1.5](https://realtimeagents.org/leaderboard/) 上的解决率达到 66.7%，成为 Skydive Index 上新的表现最好的 agent！它比 OpenAI 的 Skydive 高出 20 个百分点，token 用量只有其约 1/12！
 - [BUA Dive](https://github.com/AliSharjeell/BUADive) 发布 v6.0.0 和 v6.0.1：会等屏幕出现变化再动手，检查每一步是否生效，能读到页面滚动区域以外的内容，重启后接着之前的会话继续。新增按住说话、唤醒词和朗读回复，API 密钥改存到系统钥匙串。作者在一台电脑上自测，每个任务跑一次，通过了 Realtime-Bench 1.5 的 10 个网页任务中的 9 个。
 - [DeskDive](https://github.com/lymvista/DeskDive) 发布 v0.6.0-rc1，代码重写，只有原来的约十分之一。它可以直接用 Claude Code、Codex、Gemini CLI 等编程 agent 的订阅，也能接实时语音模型。有风险的操作不再先询问，也不再自动避开密码管理器：移动鼠标或按键即可让它停下，不许它碰的应用要自己列出来。
 - H Company 的 [Hover](https://github.com/hcompai/hover) 发布 v0.1.12：能在屏幕上标出下一步该做什么，并等你做完；打开记忆后，会记住你让它记的事；支持 Ubuntu 的 GNOME 桌面（Wayland），目前只在虚拟机里试过。
